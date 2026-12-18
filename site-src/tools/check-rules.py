@@ -4,13 +4,12 @@ footer markup (an element whose whole text is the word Penda; labels from the bo
 "Get Penda" are text, not a wordmark), text-transform: uppercase, and box-shadow."""
 import os, re, sys
 
-SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'site')
 fails = []
 
 def rel(f): return os.path.relpath(f, SITE)
 
 for root, _, names in os.walk(SITE):
-    if root.startswith(os.path.join(SITE, 'tools')): continue
     for n in names:
         f = os.path.join(root, n)
         if not n.endswith(('.html', '.css', '.js', '.svg')): continue

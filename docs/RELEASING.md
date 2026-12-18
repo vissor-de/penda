@@ -24,12 +24,31 @@ For the next version, raise `MARKETING_VERSION` and `CURRENT_PROJECT_VERSION` in
 
 ## Website
 
-penda.pro lives in `site/` and is deployed to Cloudflare Pages (project `penda`). After each app release:
+penda.pro is built from `site-src/` (see `site-src/README.md`) into `site/` and deployed to Cloudflare Pages (project `penda`). Never edit `site/` by hand: it is rebuilt from scratch. After each app release:
 
-1. Update `/releases/` (`site/releases/index.html`) with the new version's notes from CHANGELOG.md, its date and its GitHub release link.
-2. Update the Download page (`site/download/index.html`): the version number and the DMG size, in the page text and in its description meta tags.
-3. Run `python3 site/tools/check-links.py`, `python3 site/tools/check-rules.py` and `site/tools/compare-boards.py` (needs Playwright); all must pass.
-4. Deploy from the repository root:
+1. Add the release to CHANGELOG.md; the `/releases/` page is built from it. Update the release tag link (`RELEASE_TAG`) in `site-src/generator/pages.py`.
+2. Update the version number and the DMG size on the Download page in `site-src/generator/site.py` (the page text and its description meta tags), and the version in the Privacy page's update-check sentence in `site-src/generator/pages.py`.
+3. Build from the repository root:
+
+```bash
+python3 site-src/build.py
+```
+
+4. Run the checks; all must pass (`compare-boards.py` needs Playwright, see `site-src/requirements.txt`):
+
+```bash
+python3 site-src/tools/check-links.py
+```
+
+```bash
+python3 site-src/tools/check-rules.py
+```
+
+```bash
+python3 site-src/tools/compare-boards.py
+```
+
+5. Commit `site-src/` and `site/` together, then deploy from the repository root:
 
 ```bash
 npx wrangler pages deploy site --project-name penda --branch main

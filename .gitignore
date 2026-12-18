@@ -31,3 +31,6 @@ Penda-sparkle-private-key.txt
 .env
 .env.*
 .wrangler/
+
+# Python
+__pycache__/

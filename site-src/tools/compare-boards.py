@@ -3,9 +3,9 @@
 
 Needs Playwright for Python and its Chromium (pip install playwright; playwright install chromium).
 
-  python3 site/tools/compare-boards.py              # every board: desktop at 1440, mobile at 390
-  python3 site/tools/compare-boards.py --only Home  # pages whose board name contains "Home"
-  python3 site/tools/compare-boards.py --widths 1100,1280,1920   # no board: layout sanity only
+  python3 site-src/tools/compare-boards.py              # every board: desktop at 1440, mobile at 390
+  python3 site-src/tools/compare-boards.py --only Home  # pages whose board name contains "Home"
+  python3 site-src/tools/compare-boards.py --widths 1100,1280,1920   # no board: layout sanity only
 
 Boards (design/site/desktop/Site*.html, 2880 px wide; design/site/mobile/Mob*.html, 780 px) are
 drawn at 2x, so every board length is halved. Elements are paired by their visible text (headings,
@@ -15,7 +15,7 @@ line-height, font-weight, letter-spacing, colour, background, border-radius, gap
 (flagged on any difference beyond rounding). Unpaired elements on either side are flagged too.
 
 Intentional differences (true facts that replace a board's claims) are listed with their reason in
-tools/board-exceptions.json; they are reported as accepted and not counted.
+site-src/tools/board-exceptions.json; they are reported as accepted and not counted.
 """
 import json, os, re, sys
 from collections import defaultdict
@@ -307,7 +307,7 @@ def main():
     args = sys.argv[1:]
     only = args[args.index('--only') + 1] if '--only' in args else ''
     widths = [int(w) for w in args[args.index('--widths') + 1].split(',')] if '--widths' in args else None
-    exc_path = os.path.join(SITE, 'tools', 'board-exceptions.json')
+    exc_path = os.path.join(ROOT, 'site-src', 'tools', 'board-exceptions.json')
     exceptions = json.load(open(exc_path)) if os.path.exists(exc_path) else []
     total = 0
     with sync_playwright() as p:

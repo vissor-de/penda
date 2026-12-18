@@ -6,7 +6,7 @@ import os, re, sys
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 
-SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'site')
 
 class Page(HTMLParser):
     def __init__(self):
@@ -32,7 +32,6 @@ def main():
     pages, external, broken, count = {}, {}, [], 0
     files = []
     for root, _, names in os.walk(SITE):
-        if '/tools' in root.replace(SITE, ''): continue
         files += [os.path.join(root, n) for n in names if n.endswith(('.html', '.css'))]
     for f in files:
         text = open(f, encoding='utf-8').read()
