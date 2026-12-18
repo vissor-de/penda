@@ -1,0 +1,95 @@
+{
+  "id": "silk",
+  "displayName": "Silk",
+  "view": "top",
+  "mediumColor": [
+    0.984,
+    0.973,
+    0.945
+  ],
+  "backgroundGradient": 0,
+  "vorticity": 0,
+  "velocityFade": 0,
+  "inkFade": 0,
+  "dropSize": 0.035,
+  "dropSwirl": 0,
+  "dropPush": 0,
+  "stirStrength": 2,
+  "stirRadius": 0.03,
+  "stirDrag": 0,
+  "gravityScale": 0,
+  "driftStrength": 0,
+  "driftScale": 0.8,
+  "driftSpeed": 0,
+  "rippleStrength": 0,
+  "rippleDamping": 0.985,
+  "refraction": 0,
+  "viscosity": 0,
+  "viscosityIterations": 20,
+  "pressureCycles": 2,
+  "paper": {
+    "toothScale": 3,
+    "toothStrength": 0.1,
+    "fibreAnisotropy": 0,
+    "paperColour": "#FBF8F1",
+    "absorbency": 10,
+    "dryingRate": 0.01,
+    "edgeDarkening": 0.6,
+    "dabSize": 0.035,
+    "dabWater": 10,
+    "pigmentLoad": 1.05,
+    "granulation": 0,
+    "pigmentDiffusion": 2000,
+    "dampSpread": 900,
+    "backrunStrength": 0,
+    "fibreLayer": 0,
+    "brushDraw": 0,
+    "wicking": 10,
+    "weave": 4,
+    "resistLine": true,
+    "holding": 0.25
+  },
+  "light": {
+    "directionDegrees": 225,
+    "shading": 0.4,
+    "selfShadow": 0,
+    "edgeGlow": 0,
+    "grain": 0.03,
+    "softStudioLight": true,
+    "sheen": 0.15
+  },
+  "inks": [
+    {
+      "color": "#D21F3C",
+      "mode": "absorb",
+      "scatterStrength": 0,
+      "weight": 0,
+      "spread": 0,
+      "staining": 1
+    },
+    {
+      "color": "#1F4FB4",
+      "mode": "absorb",
+      "scatterStrength": 0,
+      "weight": 0,
+      "spread": 0,
+      "staining": 1
+    },
+    {
+      "color": "#F2B705",
+      "mode": "absorb",
+      "scatterStrength": 0,
+      "weight": 0,
+      "spread": 0,
+      "staining": 1
+    },
+    {
+      "color": "#FAF9F4",
+      "mode": "scatter",
+      "scatterStrength": 1.5,
+      "weight": 0,
+      "spread": 0,
+      "staining": 1
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: rgb(243, 241, 236);
+  color: #2a2a2a;
+  font: 13px/1.5 system-ui, -apple-system, sans-serif;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+#water {
+  cursor: none;
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  display: block;
+}
+
+.panel {
+  position: fixed;
+  top: 24px;
+  right: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px;
+  background: rgba(250, 249, 246, 0.94);
+  border: 1px solid #d4d2cc;
+  border-radius: 6px;
+  font-variant-numeric: tabular-nums;
+}
+
+.panel-row {
+  display: grid;
+  grid-template-columns: 120px 160px 48px;
+  align-items: center;
+  gap: 10px;
+}
+
+.panel-value {
+  text-align: right;
+}
+
+.panel button {
+  margin-top: 8px;
+  padding: 6px 12px;
+  font: inherit;
+  color: inherit;
+  background: #ecebe6;
+  border: 1px solid #c8c6c0;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.panel button:hover {
+  background: #e2e0da;
+}
+
+.panel {
+  right: auto;
+  left: 24px;
+}
+
+.panel-readout {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 10px;
+}
+
+.panel-row input[type='checkbox'] {
+  justify-self: start;
+  margin: 0;
+}
+
+.status {
+  position: fixed;
+  top: 24px;
+  right: 24px;
+  pointer-events: none;
+}
+
+.bottom {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.tools {
+  display: flex;
+  gap: 14px;
+}
+
+.tools button {
+  padding: 0;
+  font: inherit;
+  color: rgba(42, 42, 42, 0.55);
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.tools button[aria-pressed='true'] {
+  color: #1a1a1a;
+}
+
+.swatches {
+  display: flex;
+  gap: 14px;
+}
+
+.swatch {
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  outline: 1px solid transparent;
+  outline-offset: 3px;
+  cursor: pointer;
+}
+
+.swatch[aria-pressed='true'] {
+  outline-color: #2a2a2a;
+}
+
+body {
+  /* What shows while the picture fades between materials. */
+  background: rgb(232, 230, 225);
+}
+
+#water {
+  transition: opacity 400ms ease;
+}
+
+.materials {
+  position: fixed;
+  left: 24px;
+  bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+
+.materials button {
+  padding: 0;
+  font: inherit;
+  color: rgba(42, 42, 42, 0.55);
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.materials button[aria-pressed='true'] {
+  color: #1a1a1a;
+}

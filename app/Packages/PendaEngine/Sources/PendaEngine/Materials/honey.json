@@ -1,0 +1,41 @@
+{
+  "id": "honey",
+  "displayName": "Honey",
+  "view": "side",
+  "mediumColor": [0.88, 0.62, 0.26],
+  "backgroundGradient": 0.2,
+  "vorticity": 0,
+  "velocityFade": 2.5,
+  "inkFade": 0.002,
+  "dropSize": 0.03,
+  "dropSwirl": 6,
+  "dropPush": 800,
+  "stirStrength": 0,
+  "stirRadius": 0.02,
+  "stirDrag": 0.5,
+  "gravityScale": 2.5,
+  "driftStrength": 0.003,
+  "driftScale": 0.8,
+  "driftSpeed": 0.04,
+  "rippleStrength": 0,
+  "rippleDamping": 0.909,
+  "refraction": 0.6,
+  "viscosity": 60,
+  "viscosityIterations": 40,
+  "pressureCycles": 2,
+  "light": {
+    "directionDegrees": 225,
+    "shading": 1,
+    "selfShadow": 0.6,
+    "edgeGlow": 0.8,
+    "grain": 0.08,
+    "softStudioLight": true,
+    "sheen": 0.2
+  },
+  "inks": [
+    { "color": "#361908", "mode": "absorb", "scatterStrength": 0, "weight": 1, "spread": 0 },
+    { "color": "#B02033", "mode": "absorb", "scatterStrength": 0, "weight": 1, "spread": 0 },
+    { "color": "#CC8F0E", "mode": "absorb", "scatterStrength": 0, "weight": 1, "spread": 0 },
+    { "color": "#FDF5E9", "mode": "scatter", "scatterStrength": 2.1, "weight": 1, "spread": 0 }
+  ]
+}

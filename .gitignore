@@ -1,0 +1,32 @@
+# Build output
+build/
+app/build/
+dist/
+DerivedData/
+.build/
+.swiftpm/
+xcuserdata/
+*.xcodeproj
+
+# Web prototype dependencies
+node_modules/
+
+# macOS
+.DS_Store
+
+# Step HR1: recorded hand sessions stay local (the folder stays)
+debug/sessions/*.jsonl
+!debug/sessions/.gitkeep
+
+# Review and generated output (step RP3)
+app/previews/
+*_look/
+app/ui-snapshots/
+app/export-samples/
+design-export.tgz
+
+# Secrets: never commit (step RP3)
+Penda-sparkle-private-key.txt
+*sparkle-private-key*
+.env
+.env.*

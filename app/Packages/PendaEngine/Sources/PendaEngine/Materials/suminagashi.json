@@ -1,0 +1,60 @@
+{
+  "id": "suminagashi",
+  "parent": "marbling",
+  "kind": "liquid",
+  "displayName": "Suminagashi",
+  "view": "top",
+  "mediumColor": [0.89, 0.89, 0.87],
+  "backgroundGradient": 0.04,
+  "vorticity": 0,
+  "velocityFade": 1,
+  "inkFade": 0,
+  "dropSize": 0.008,
+  "dropSwirl": 0,
+  "dropPush": 0,
+  "stirStrength": 0,
+  "stirRadius": 0.02,
+  "stirDrag": 0,
+  "gravityScale": 0,
+  "driftStrength": 0,
+  "driftScale": 2.2,
+  "driftSpeed": 0,
+  "rippleStrength": 0,
+  "rippleDamping": 0.985,
+  "refraction": 0,
+  "viscosity": 0,
+  "viscosityIterations": 20,
+  "pressureCycles": 2,
+  "light": {
+    "directionDegrees": 225,
+    "shading": 0,
+    "selfShadow": 0,
+    "edgeGlow": 0,
+    "grain": 0.04,
+    "softStudioLight": true,
+    "sheen": 0
+  },
+  "topView": {
+    "surfaceDrag": 0,
+    "marbling": {
+      "palette": ["#1B1B1D", "#2A3A66", "#9A3F2B", "clear"],
+      "spreadTime": 0.6,
+      "stylusShift": 30,
+      "combShift": 0,
+      "falloffLength": 40,
+      "falloffBase": 0.5,
+      "combSpacing": 24,
+      "combFalloff": 8,
+      "sheen": 0.03,
+      "spread": 1.6,
+      "drift": 3,
+      "jitter": 8
+    }
+  },
+  "inks": [
+    { "color": "#1B1B1D", "mode": "absorb", "scatterStrength": 0, "weight": 0, "spread": 0 },
+    { "color": "#2A3A66", "mode": "absorb", "scatterStrength": 0, "weight": 0, "spread": 0 },
+    { "color": "#9A3F2B", "mode": "absorb", "scatterStrength": 0, "weight": 0, "spread": 0 },
+    { "color": "#E3E3DE", "mode": "absorb", "scatterStrength": 0, "weight": 0, "spread": 0 }
+  ]
+}

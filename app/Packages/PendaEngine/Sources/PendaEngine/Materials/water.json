@@ -1,0 +1,41 @@
+{
+  "id": "water",
+  "displayName": "Water",
+  "view": "side",
+  "mediumColor": [0.953, 0.945, 0.925],
+  "backgroundGradient": 0.12,
+  "vorticity": 3,
+  "velocityFade": 0.15,
+  "inkFade": 0,
+  "dropSize": 0.03,
+  "dropSwirl": 40,
+  "dropPush": 0,
+  "stirStrength": 25,
+  "stirRadius": 0.06,
+  "stirDrag": 0,
+  "gravityScale": 11,
+  "driftStrength": 0.06,
+  "driftScale": 0.8,
+  "driftSpeed": 0.04,
+  "rippleStrength": 0,
+  "rippleDamping": 0.985,
+  "refraction": 0.6,
+  "viscosity": 0,
+  "viscosityIterations": 20,
+  "pressureCycles": 2,
+  "light": {
+    "directionDegrees": 225,
+    "shading": 0.55,
+    "selfShadow": 0.4,
+    "edgeGlow": 0.35,
+    "grain": 0.08,
+    "softStudioLight": true,
+    "sheen": 0.2
+  },
+  "inks": [
+    { "color": "#2747FF", "mode": "absorb", "scatterStrength": 0, "weight": 1, "spread": 0 },
+    { "color": "#FF2E7E", "mode": "absorb", "scatterStrength": 0, "weight": 1, "spread": 0 },
+    { "color": "#FFA51F", "mode": "absorb", "scatterStrength": 0, "weight": 1, "spread": 0 },
+    { "color": "#F4F2ED", "mode": "scatter", "scatterStrength": 1.5, "weight": 1, "spread": 0 }
+  ]
+}

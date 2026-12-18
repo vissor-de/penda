@@ -1,0 +1,775 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "AppIcon.dc.html": {
+      "h": 416,
+      "title": "App icon",
+      "w": 1328,
+      "x": 0,
+      "y": 0,
+      "page": "foundation"
+    },
+    "Studio.dc.html": {
+      "h": 2160,
+      "title": "Studio workspace",
+      "w": 3840,
+      "x": 7840,
+      "y": 0,
+      "page": "app"
+    },
+    "Tokens.dc.html": {
+      "h": 4186,
+      "title": "Tokens",
+      "w": 3840,
+      "x": 0,
+      "y": 536,
+      "page": "foundation"
+    },
+    "Components.dc.html": {
+      "h": 2008,
+      "title": "Components",
+      "w": 3840,
+      "x": 3920,
+      "y": 536,
+      "page": "foundation"
+    },
+    "Gallery.dc.html": {
+      "h": 2160,
+      "title": "Gallery",
+      "w": 3840,
+      "x": 0,
+      "y": 0,
+      "page": "app"
+    },
+    "NewCanvas.dc.html": {
+      "h": 2160,
+      "title": "New canvas",
+      "w": 3840,
+      "x": 3920,
+      "y": 0,
+      "page": "app"
+    },
+    "FullScreen.dc.html": {
+      "h": 2160,
+      "title": "Full screen, resting",
+      "w": 3840,
+      "x": 11760,
+      "y": 0,
+      "page": "app"
+    },
+    "FullScreenNear.dc.html": {
+      "h": 2160,
+      "title": "Full screen, toolbar open",
+      "w": 3840,
+      "x": 15680,
+      "y": 0,
+      "page": "app"
+    },
+    "Export.dc.html": {
+      "h": 2160,
+      "title": "Export",
+      "w": 3840,
+      "x": 19600,
+      "y": 0,
+      "page": "app"
+    },
+    "Guide.dc.html": {
+      "h": 2160,
+      "title": "First-time guide",
+      "w": 3840,
+      "x": 23520,
+      "y": 0,
+      "page": "app"
+    },
+    "StudioFinger.dc.html": {
+      "h": 2160,
+      "title": "Studio, finger tool",
+      "w": 3840,
+      "x": 0,
+      "y": 2280,
+      "page": "app"
+    },
+    "StudioBrush.dc.html": {
+      "h": 2160,
+      "title": "Studio, brush tool",
+      "w": 3840,
+      "x": 3920,
+      "y": 2280,
+      "page": "app"
+    },
+    "StudioPalette.dc.html": {
+      "h": 2160,
+      "title": "Studio, ink palette",
+      "w": 3840,
+      "x": 7840,
+      "y": 2280,
+      "page": "app"
+    },
+    "StudioMaterial.dc.html": {
+      "h": 2160,
+      "title": "Studio, material",
+      "w": 3840,
+      "x": 11760,
+      "y": 2280,
+      "page": "app"
+    },
+    "StudioPaused.dc.html": {
+      "h": 2160,
+      "title": "Studio, paused",
+      "w": 3840,
+      "x": 15680,
+      "y": 2280,
+      "page": "app"
+    },
+    "Settings.dc.html": {
+      "h": 2160,
+      "title": "Settings",
+      "w": 3840,
+      "x": 19600,
+      "y": 2280,
+      "page": "app"
+    },
+    "Welcome.dc.html": {
+      "h": 2160,
+      "title": "Welcome",
+      "w": 3840,
+      "x": 0,
+      "y": 4560,
+      "page": "app"
+    },
+    "Camera.dc.html": {
+      "h": 2160,
+      "title": "Camera permission",
+      "w": 3840,
+      "x": 3920,
+      "y": 4560,
+      "page": "app"
+    },
+    "GalleryEmpty.dc.html": {
+      "h": 2160,
+      "title": "Gallery, empty",
+      "w": 3840,
+      "x": 7840,
+      "y": 4560,
+      "page": "app"
+    },
+    "StudioPaper.dc.html": {
+      "h": 2160,
+      "title": "Studio, watercolour paper",
+      "w": 3840,
+      "x": 0,
+      "y": 6840,
+      "page": "app"
+    },
+    "StudioSilk.dc.html": {
+      "h": 2160,
+      "title": "Studio, silk with resist line",
+      "w": 3840,
+      "x": 3920,
+      "y": 6840,
+      "page": "app"
+    },
+    "Tools.dc.html": {
+      "h": 2160,
+      "title": "All tools",
+      "w": 3840,
+      "x": 7840,
+      "y": 6840,
+      "page": "app"
+    },
+    "NewCanvasSurface.dc.html": {
+      "h": 2160,
+      "title": "New canvas, surfaces",
+      "w": 3840,
+      "x": 11760,
+      "y": 6840,
+      "page": "app"
+    },
+    "ExportVideo.dc.html": {
+      "h": 2160,
+      "title": "Export, video",
+      "w": 3840,
+      "x": 0,
+      "y": 9120,
+      "page": "app"
+    },
+    "ExportPrint.dc.html": {
+      "h": 2160,
+      "title": "Export, print",
+      "w": 3840,
+      "x": 3920,
+      "y": 9120,
+      "page": "app"
+    },
+    "ExportMachine.dc.html": {
+      "h": 2160,
+      "title": "Export, machine",
+      "w": 3840,
+      "x": 7840,
+      "y": 9120,
+      "page": "app"
+    },
+    "Guide2.dc.html": {
+      "h": 2160,
+      "title": "Guide, stir",
+      "w": 3840,
+      "x": 11760,
+      "y": 9120,
+      "page": "app"
+    },
+    "Guide3.dc.html": {
+      "h": 2160,
+      "title": "Guide, change ink",
+      "w": 3840,
+      "x": 15680,
+      "y": 9120,
+      "page": "app"
+    },
+    "Guide4.dc.html": {
+      "h": 2160,
+      "title": "Guide, slow motion",
+      "w": 3840,
+      "x": 19600,
+      "y": 9120,
+      "page": "app"
+    },
+    "CameraLost.dc.html": {
+      "h": 2160,
+      "title": "Camera not available",
+      "w": 3840,
+      "x": 0,
+      "y": 11400,
+      "page": "app"
+    },
+    "HandNotSeen.dc.html": {
+      "h": 2160,
+      "title": "Hand not seen",
+      "w": 3840,
+      "x": 3920,
+      "y": 11400,
+      "page": "app"
+    },
+    "SlowMac.dc.html": {
+      "h": 2160,
+      "title": "Quality lowered",
+      "w": 3840,
+      "x": 7840,
+      "y": 11400,
+      "page": "app"
+    },
+    "MenuBar.dc.html": {
+      "h": 2160,
+      "title": "Menu bar",
+      "w": 3840,
+      "x": 11760,
+      "y": 11400,
+      "page": "app"
+    },
+    "About.dc.html": {
+      "h": 2160,
+      "title": "About Penda",
+      "w": 3840,
+      "x": 15680,
+      "y": 11400,
+      "page": "app"
+    },
+    "NewCanvasMarbling.dc.html": {
+      "h": 2160,
+      "title": "New canvas, marbling",
+      "w": 3840,
+      "x": 0,
+      "y": 13680,
+      "page": "app"
+    },
+    "StudioMarbling.dc.html": {
+      "h": 2160,
+      "title": "Studio, marbling with comb",
+      "w": 3840,
+      "x": 3920,
+      "y": 13680,
+      "page": "app"
+    },
+    "StudioMarblingPrint.dc.html": {
+      "h": 2160,
+      "title": "Marbling, print lifted",
+      "w": 3840,
+      "x": 7840,
+      "y": 13680,
+      "page": "app"
+    },
+    "StudioPen.dc.html": {
+      "h": 2160,
+      "title": "Studio, pen",
+      "w": 3840,
+      "x": 11760,
+      "y": 13680,
+      "page": "app"
+    },
+    "StudioSponge.dc.html": {
+      "h": 2160,
+      "title": "Studio, lift",
+      "w": 3840,
+      "x": 15680,
+      "y": 13680,
+      "page": "app"
+    },
+    "StudioKnife.dc.html": {
+      "h": 2160,
+      "title": "Studio, palette knife",
+      "w": 3840,
+      "x": 19600,
+      "y": 13680,
+      "page": "app"
+    },
+    "GalleryMenu.dc.html": {
+      "h": 2160,
+      "title": "Gallery, item actions",
+      "w": 3840,
+      "x": 0,
+      "y": 15960,
+      "page": "app"
+    },
+    "GalleryRename.dc.html": {
+      "h": 2160,
+      "title": "Gallery, renaming",
+      "w": 3840,
+      "x": 3920,
+      "y": 15960,
+      "page": "app"
+    },
+    "GalleryDelete.dc.html": {
+      "h": 2160,
+      "title": "Gallery, delete",
+      "w": 3840,
+      "x": 7840,
+      "y": 15960,
+      "page": "app"
+    },
+    "StudioPalettes.dc.html": {
+      "h": 2160,
+      "title": "Studio, saved palettes",
+      "w": 3840,
+      "x": 11760,
+      "y": 15960,
+      "page": "app"
+    },
+    "NewCanvasInvalid.dc.html": {
+      "h": 2160,
+      "title": "New canvas, invalid size",
+      "w": 3840,
+      "x": 15680,
+      "y": 15960,
+      "page": "app"
+    },
+    "ExportProgress.dc.html": {
+      "h": 2160,
+      "title": "Export, in progress",
+      "w": 3840,
+      "x": 19600,
+      "y": 15960,
+      "page": "app"
+    },
+    "ExportDone.dc.html": {
+      "h": 2160,
+      "title": "Export, done",
+      "w": 3840,
+      "x": 23520,
+      "y": 15960,
+      "page": "app"
+    },
+    "ExportFailed.dc.html": {
+      "h": 2160,
+      "title": "Export, failed",
+      "w": 3840,
+      "x": 27440,
+      "y": 15960,
+      "page": "app"
+    },
+    "CameraDenied.dc.html": {
+      "h": 2160,
+      "title": "Camera access off",
+      "w": 3840,
+      "x": 0,
+      "y": 18240,
+      "page": "app"
+    },
+    "NoCamera.dc.html": {
+      "h": 2160,
+      "title": "No camera found",
+      "w": 3840,
+      "x": 3920,
+      "y": 18240,
+      "page": "app"
+    },
+    "GuideHands1.dc.html": {
+      "h": 2160,
+      "title": "Hands guide, show hand",
+      "w": 3840,
+      "x": 7840,
+      "y": 18240,
+      "page": "app"
+    },
+    "GuideHands2.dc.html": {
+      "h": 2160,
+      "title": "Hands guide, pinch",
+      "w": 3840,
+      "x": 11760,
+      "y": 18240,
+      "page": "app"
+    },
+    "GuideHands3.dc.html": {
+      "h": 2160,
+      "title": "Hands guide, point",
+      "w": 3840,
+      "x": 15680,
+      "y": 18240,
+      "page": "app"
+    },
+    "GuideDone.dc.html": {
+      "h": 2160,
+      "title": "Guide finished",
+      "w": 3840,
+      "x": 19600,
+      "y": 18240,
+      "page": "app"
+    },
+    "Loading.dc.html": {
+      "h": 2160,
+      "title": "Loading",
+      "w": 3840,
+      "x": 23520,
+      "y": 18240,
+      "page": "app"
+    },
+    "MenuPenda.dc.html": {
+      "h": 2160,
+      "title": "Penda menu",
+      "w": 3840,
+      "x": 0,
+      "y": 20520,
+      "page": "app"
+    },
+    "MenuFile.dc.html": {
+      "h": 2160,
+      "title": "File menu",
+      "w": 3840,
+      "x": 3920,
+      "y": 20520,
+      "page": "app"
+    },
+    "MenuEdit.dc.html": {
+      "h": 2160,
+      "title": "Edit menu",
+      "w": 3840,
+      "x": 7840,
+      "y": 20520,
+      "page": "app"
+    },
+    "MenuView.dc.html": {
+      "h": 2160,
+      "title": "View menu",
+      "w": 3840,
+      "x": 11760,
+      "y": 20520,
+      "page": "app"
+    },
+    "DockIcon.dc.html": {
+      "h": 2160,
+      "title": "Penda in the Dock",
+      "w": 3840,
+      "x": 15680,
+      "y": 20520,
+      "page": "app"
+    },
+    "GalleryMany.dc.html": {
+      "h": 3632,
+      "title": "Gallery, many artworks",
+      "w": 3840,
+      "x": 0,
+      "y": 22800,
+      "page": "app"
+    },
+    "StudioZoomIn.dc.html": {
+      "h": 2160,
+      "title": "Studio, zoomed in",
+      "w": 3840,
+      "x": 3920,
+      "y": 22800,
+      "page": "app"
+    },
+    "StudioZoomOut.dc.html": {
+      "h": 2160,
+      "title": "Studio, zoomed out",
+      "w": 3840,
+      "x": 7840,
+      "y": 22800,
+      "page": "app"
+    },
+    "QuitExporting.dc.html": {
+      "h": 2160,
+      "title": "Quit while exporting",
+      "w": 3840,
+      "x": 11760,
+      "y": 22800,
+      "page": "app"
+    },
+    "PhysicsWater.dc.html": {
+      "h": 2160,
+      "title": "Physics, water",
+      "w": 3840,
+      "x": 0,
+      "y": 26552,
+      "page": "app"
+    },
+    "PhysicsInks.dc.html": {
+      "h": 2160,
+      "title": "Physics, inks",
+      "w": 3840,
+      "x": 3920,
+      "y": 26552,
+      "page": "app"
+    },
+    "PhysicsLight.dc.html": {
+      "h": 2160,
+      "title": "Physics, light",
+      "w": 3840,
+      "x": 7840,
+      "y": 26552,
+      "page": "app"
+    },
+    "PhysicsPresets.dc.html": {
+      "h": 2160,
+      "title": "Physics, all presets",
+      "w": 3840,
+      "x": 11760,
+      "y": 26552,
+      "page": "app"
+    },
+    "PhysicsSave.dc.html": {
+      "h": 2160,
+      "title": "Physics, save preset",
+      "w": 3840,
+      "x": 15680,
+      "y": 26552,
+      "page": "app"
+    },
+    "PhysicsPaper.dc.html": {
+      "h": 2160,
+      "title": "Physics, watercolour paper",
+      "w": 3840,
+      "x": 19600,
+      "y": 26552,
+      "page": "app"
+    },
+    "PhysicsSmoke.dc.html": {
+      "h": 2160,
+      "title": "Physics, smoke",
+      "w": 3840,
+      "x": 23520,
+      "y": 26552,
+      "page": "app"
+    },
+    "PhysicsSilk.dc.html": {
+      "h": 2160,
+      "title": "Physics, silk",
+      "w": 3840,
+      "x": 27440,
+      "y": 26552,
+      "page": "app"
+    },
+    "PhysicsMarbling.dc.html": {
+      "h": 2160,
+      "title": "Physics, marbling",
+      "w": 3840,
+      "x": 31360,
+      "y": 26552,
+      "page": "app"
+    },
+    "PhysicsHoney.dc.html": {
+      "h": 2160,
+      "title": "Physics, honey",
+      "w": 3840,
+      "x": 0,
+      "y": 28832,
+      "page": "app"
+    },
+    "PhysicsMilk.dc.html": {
+      "h": 2160,
+      "title": "Physics, milk in tea",
+      "w": 3840,
+      "x": 3920,
+      "y": 28832,
+      "page": "app"
+    },
+    "PhysicsOil.dc.html": {
+      "h": 2160,
+      "title": "Physics, oil on water",
+      "w": 3840,
+      "x": 7840,
+      "y": 28832,
+      "page": "app"
+    },
+    "PhysicsSoap.dc.html": {
+      "h": 2160,
+      "title": "Physics, soap film",
+      "w": 3840,
+      "x": 11760,
+      "y": 28832,
+      "page": "app"
+    },
+    "PhysicsMetal.dc.html": {
+      "h": 2160,
+      "title": "Physics, liquid metal",
+      "w": 3840,
+      "x": 15680,
+      "y": 28832,
+      "page": "app"
+    },
+    "PhysicsRice.dc.html": {
+      "h": 2160,
+      "title": "Physics, rice paper",
+      "w": 3840,
+      "x": 19600,
+      "y": 28832,
+      "page": "app"
+    },
+    "PhysicsCanvas.dc.html": {
+      "h": 2160,
+      "title": "Physics, canvas",
+      "w": 3840,
+      "x": 23520,
+      "y": 28832,
+      "page": "app"
+    },
+    "PhysicsLinen.dc.html": {
+      "h": 2160,
+      "title": "Physics, linen",
+      "w": 3840,
+      "x": 27440,
+      "y": 28832,
+      "page": "app"
+    },
+    "PhysicsWood.dc.html": {
+      "h": 2160,
+      "title": "Physics, wood",
+      "w": 3840,
+      "x": 31360,
+      "y": 28832,
+      "page": "app"
+    },
+    "PhysicsSumi.dc.html": {
+      "h": 2160,
+      "title": "Physics, suminagashi",
+      "w": 3840,
+      "x": 35280,
+      "y": 28832,
+      "page": "app"
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-12-10T22:36:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "view": "canvas"
+  },
+  "notes": {},
+  "order": [
+    "AppIcon.dc.html",
+    "Tokens.dc.html",
+    "Components.dc.html",
+    "Gallery.dc.html",
+    "NewCanvas.dc.html",
+    "Studio.dc.html",
+    "FullScreen.dc.html",
+    "FullScreenNear.dc.html",
+    "Export.dc.html",
+    "Guide.dc.html",
+    "StudioFinger.dc.html",
+    "StudioBrush.dc.html",
+    "StudioPalette.dc.html",
+    "StudioMaterial.dc.html",
+    "StudioPaused.dc.html",
+    "Settings.dc.html",
+    "Welcome.dc.html",
+    "Camera.dc.html",
+    "GalleryEmpty.dc.html",
+    "StudioPaper.dc.html",
+    "StudioSilk.dc.html",
+    "Tools.dc.html",
+    "NewCanvasSurface.dc.html",
+    "ExportVideo.dc.html",
+    "ExportPrint.dc.html",
+    "ExportMachine.dc.html",
+    "Guide2.dc.html",
+    "Guide3.dc.html",
+    "Guide4.dc.html",
+    "CameraLost.dc.html",
+    "HandNotSeen.dc.html",
+    "SlowMac.dc.html",
+    "MenuBar.dc.html",
+    "About.dc.html",
+    "NewCanvasMarbling.dc.html",
+    "StudioMarbling.dc.html",
+    "StudioMarblingPrint.dc.html",
+    "StudioPen.dc.html",
+    "StudioSponge.dc.html",
+    "StudioKnife.dc.html",
+    "GalleryMenu.dc.html",
+    "GalleryRename.dc.html",
+    "GalleryDelete.dc.html",
+    "StudioPalettes.dc.html",
+    "NewCanvasInvalid.dc.html",
+    "ExportProgress.dc.html",
+    "ExportDone.dc.html",
+    "ExportFailed.dc.html",
+    "CameraDenied.dc.html",
+    "NoCamera.dc.html",
+    "GuideHands1.dc.html",
+    "GuideHands2.dc.html",
+    "GuideHands3.dc.html",
+    "GuideDone.dc.html",
+    "Loading.dc.html",
+    "MenuPenda.dc.html",
+    "MenuFile.dc.html",
+    "MenuEdit.dc.html",
+    "MenuView.dc.html",
+    "DockIcon.dc.html",
+    "GalleryMany.dc.html",
+    "StudioZoomIn.dc.html",
+    "StudioZoomOut.dc.html",
+    "QuitExporting.dc.html",
+    "PhysicsWater.dc.html",
+    "PhysicsInks.dc.html",
+    "PhysicsLight.dc.html",
+    "PhysicsPresets.dc.html",
+    "PhysicsSave.dc.html",
+    "PhysicsPaper.dc.html",
+    "PhysicsSmoke.dc.html",
+    "PhysicsSilk.dc.html",
+    "PhysicsMarbling.dc.html",
+    "PhysicsHoney.dc.html",
+    "PhysicsMilk.dc.html",
+    "PhysicsOil.dc.html",
+    "PhysicsSoap.dc.html",
+    "PhysicsMetal.dc.html",
+    "PhysicsRice.dc.html",
+    "PhysicsCanvas.dc.html",
+    "PhysicsLinen.dc.html",
+    "PhysicsWood.dc.html",
+    "PhysicsSumi.dc.html"
+  ],
+  "pages": [
+    {
+      "id": "foundation",
+      "name": "Foundation"
+    },
+    {
+      "id": "app",
+      "name": "App"
+    }
+  ],
+  "title": "Penda brand foundation"
+}

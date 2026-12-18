@@ -1,0 +1,156 @@
+name: Penda
+
+options:
+  bundleIdPrefix: pro.penda
+  deploymentTarget:
+    macOS: "26.0"
+  createIntermediateGroups: true
+  developmentLanguage: en
+
+packages:
+  PendaEngine:
+    path: Packages/PendaEngine
+  PendaUI:
+    path: Packages/PendaUI
+  # Step RL1: updates from the GitHub releases' appcast.
+  Sparkle:
+    url: https://github.com/sparkle-project/Sparkle
+    from: "2.6.0"
+
+targets:
+  Penda:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources/PendaApp
+      - path: Resources
+    dependencies:
+      - package: PendaEngine
+        product: PendaEngine
+      - package: PendaUI
+        product: PendaUI
+      - package: PendaUI
+        product: PendaStudio
+      - package: Sparkle
+        product: Sparkle
+        # Step SG1: no `embed: true` / `codeSign: true` here. Xcode already embeds Sparkle's binary
+        # framework; XcodeGen's explicit embed adds a second copy of the package product
+        # ("Sparkle-product"), which does not exist, and the build fails. The "Sign Sparkle and the
+        # app" phase below signs it.
+    info:
+      path: Sources/PendaApp/Info.plist
+      properties:
+        CFBundleDisplayName: Penda
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSApplicationCategoryType: public.app-category.graphics-design
+        LSMinimumSystemVersion: "26.0"
+        # Step 4.10: hands. Shown by macOS when Penda first asks for the camera.
+        NSCameraUsageDescription: "Penda uses the camera to see your hands while you paint. The picture stays on your Mac."
+        # Step RL1: Sparkle. The appcast ships with each GitHub release; checks run daily. The
+        # public key is pasted in by scripts/sparkle-keys.sh's output (docs/RELEASING.md).
+        SUFeedURL: https://github.com/vissor-de/penda/releases/latest/download/appcast.xml
+        SUPublicEDKey: QGenxNkCTYkKdR29l2oeehXQXf82wlsLLRm1UXEbkjY=
+        SUEnableAutomaticChecks: true
+        SUScheduledCheckInterval: 86400
+        # Sandboxed: Sparkle installs through its installer launcher service.
+        SUEnableInstallerLauncherService: true
+        # Step 4.7: the .penda artwork (a package Finder shows as one file) opens in Penda.
+        UTExportedTypeDeclarations:
+          - UTTypeIdentifier: pro.penda.artwork
+            UTTypeDescription: Penda Artwork
+            UTTypeConformsTo: [com.apple.package, public.composite-content]
+            UTTypeTagSpecification:
+              public.filename-extension: [penda]
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: Penda Artwork
+            CFBundleTypeRole: Editor
+            LSHandlerRank: Owner
+            LSItemContentTypes: [pro.penda.artwork]
+            LSTypeIsPackage: true
+    postBuildScripts:
+      # Step I1: AppIcon.icns with all ten sizes (actool keeps only 16 to 256 px), written after
+      # actool, and the bundle's date moved on so macOS's icon caches see this build.
+      - name: Full app icon
+        path: Scripts/full-app-icon.sh
+        basedOnDependencyAnalysis: false
+        inputFiles:
+          - $(SRCROOT)/Resources/Assets.xcassets/AppIcon.appiconset/icon_16x16.png
+          - $(SRCROOT)/Resources/Assets.xcassets/AppIcon.appiconset/icon_16x16@2x.png
+          - $(SRCROOT)/Resources/Assets.xcassets/AppIcon.appiconset/icon_32x32.png
+          - $(SRCROOT)/Resources/Assets.xcassets/AppIcon.appiconset/icon_32x32@2x.png
+          - $(SRCROOT)/Resources/Assets.xcassets/AppIcon.appiconset/icon_128x128.png
+          - $(SRCROOT)/Resources/Assets.xcassets/AppIcon.appiconset/icon_128x128@2x.png
+          - $(SRCROOT)/Resources/Assets.xcassets/AppIcon.appiconset/icon_256x256.png
+          - $(SRCROOT)/Resources/Assets.xcassets/AppIcon.appiconset/icon_256x256@2x.png
+          - $(SRCROOT)/Resources/Assets.xcassets/AppIcon.appiconset/icon_512x512.png
+          - $(SRCROOT)/Resources/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x.png
+        outputFiles:
+          - $(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/AppIcon.icns
+      # Step SG1: Sparkle keeps its developer's signature (another Team ID) and library validation
+      # refused it at launch. Every build re-signs Sparkle's helpers, Sparkle and the app ad hoc,
+      # inside out, with scripts/sign-app.sh (as make-dmg.sh does). The app bundle is its input, so
+      # it runs on the finished bundle; Xcode refuses the bundle as an output too (a mutating task
+      # with no virtual output node), so a stamp file is the output.
+      - name: Sign Sparkle and the app
+        script: |
+          "${SRCROOT}/../scripts/sign-app.sh" "${TARGET_BUILD_DIR}/${WRAPPER_NAME}" "${TARGET_TEMP_DIR}/${FULL_PRODUCT_NAME}.xcent" || exit 1
+          # Step SG2: Release builds prove dyld loads Sparkle (Penda itself never runs).
+          if [ "${CONFIGURATION}" = "Release" ]; then
+              "${SRCROOT}/../scripts/verify-load.sh" "${TARGET_BUILD_DIR}/${WRAPPER_NAME}" || exit 1
+          fi
+          touch "${DERIVED_FILE_DIR}/sign-app.stamp"
+        basedOnDependencyAnalysis: false
+        inputFiles:
+          - $(SRCROOT)/../scripts/sign-app.sh
+          - $(SRCROOT)/../scripts/verify-load.sh
+          - $(TARGET_BUILD_DIR)/$(WRAPPER_NAME)
+        outputFiles:
+          - $(DERIVED_FILE_DIR)/sign-app.stamp
+    entitlements:
+      path: Sources/PendaApp/Penda.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        # Step SG2: under the hardened runtime, library validation refuses the ad hoc Sparkle
+        # framework (no Team ID) even in an ad hoc app; Penda is not notarised. The hardened
+        # runtime stays on. scripts/verify-load.sh proves Sparkle loads with this and not without.
+        com.apple.security.cs.disable-library-validation: true
+        # Export Artwork File… writes where the person chooses (step 4.7).
+        com.apple.security.files.user-selected.read-write: true
+        # Exports go to ~/Pictures/Penda by default, and folders chosen for them are remembered
+        # as security-scoped bookmarks (step 4.8).
+        com.apple.security.assets.pictures.read-write: true
+        com.apple.security.files.bookmarks.app-scope: true
+        # Hands (step 4.10): the camera, read on the Mac and never recorded.
+        com.apple.security.device.camera: true
+        # Step HR2: hand sessions are written to ~/Desktop/Penda/debug/sessions/ with no dialog.
+        # Development only: RELEASING.md removes it before the public DMG is built.
+        com.apple.security.temporary-exception.files.home-relative-path.read-write:
+          - /Desktop/Penda/debug/sessions/
+        # Step RL1: Sparkle fetches the appcast and updates, and talks to its installer services.
+        com.apple.security.network.client: true
+        com.apple.security.temporary-exception.mach-lookup.global-name:
+          - $(PRODUCT_BUNDLE_IDENTIFIER)-spks
+          - $(PRODUCT_BUNDLE_IDENTIFIER)-spki
+    settings:
+      base:
+        PRODUCT_NAME: Penda
+        PRODUCT_BUNDLE_IDENTIFIER: pro.penda.app
+        # The app icon (AppIcon board), rendered by Scripts/make-app-icon.swift.
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        # Step RL1: the first public release.
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "100"
+        MACOSX_DEPLOYMENT_TARGET: "26.0"
+        SWIFT_VERSION: "6.0"
+        SWIFT_STRICT_CONCURRENCY: complete
+        ARCHS: arm64
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGN_STYLE: Manual
+        DEVELOPMENT_TEAM: ""
+        ENABLE_APP_SANDBOX: YES
+        ENABLE_HARDENED_RUNTIME: YES
+      configs:
+        Release:
+          # Keep the debugger entitlement (get-task-allow) out of Release builds.
+          CODE_SIGN_INJECT_BASE_ENTITLEMENTS: NO

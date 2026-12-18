@@ -1,0 +1,55 @@
+{
+  "id": "oil-on-water",
+  "kind": "liquid",
+  "displayName": "Oil on water",
+  "view": "top",
+  "mediumColor": [0.88, 0.86, 0.81],
+  "backgroundGradient": 0.04,
+  "vorticity": 0,
+  "velocityFade": 0.5,
+  "inkFade": 0,
+  "dropSize": 0.0116,
+  "dropSwirl": 0,
+  "dropPush": 0,
+  "stirStrength": 10,
+  "stirRadius": 0.04,
+  "stirDrag": 0,
+  "gravityScale": 0,
+  "driftStrength": 0,
+  "driftScale": 2.2,
+  "driftSpeed": 0,
+  "rippleStrength": 0,
+  "rippleDamping": 0.985,
+  "refraction": 1,
+  "viscosity": 10,
+  "viscosityIterations": 20,
+  "pressureCycles": 2,
+  "light": {
+    "directionDegrees": 225,
+    "shading": 0,
+    "selfShadow": 0,
+    "edgeGlow": 0,
+    "grain": 0.04,
+    "softStudioLight": true,
+    "sheen": 0
+  },
+  "topView": {
+    "surfaceDrag": 1.5,
+    "oil": {
+      "surfaceTension": 1000000,
+      "interfaceWidth": 0.5,
+      "sharpening": 0.25,
+      "sharpeningPasses": 8,
+      "lensDepth": 1.6,
+      "lensBody": 0.15,
+      "rimBrightness": 0.6,
+      "edgeDarkening": 0.2
+    }
+  },
+  "inks": [
+    { "color": "#E09A2B", "mode": "absorb", "scatterStrength": 0, "weight": 0, "spread": 0 },
+    { "color": "#1E9C94", "mode": "absorb", "scatterStrength": 0, "weight": 0, "spread": 0 },
+    { "color": "#D0506E", "mode": "absorb", "scatterStrength": 0, "weight": 0, "spread": 0 },
+    { "color": "#6A55C2", "mode": "absorb", "scatterStrength": 0, "weight": 0, "spread": 0 }
+  ]
+}

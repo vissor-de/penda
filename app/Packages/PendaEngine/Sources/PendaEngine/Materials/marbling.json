@@ -1,0 +1,56 @@
+{
+  "id": "marbling",
+  "kind": "liquid",
+  "displayName": "Marbling",
+  "view": "top",
+  "mediumColor": [0.88, 0.86, 0.81],
+  "backgroundGradient": 0.04,
+  "vorticity": 0,
+  "velocityFade": 1,
+  "inkFade": 0,
+  "dropSize": 0.02,
+  "dropSwirl": 0,
+  "dropPush": 0,
+  "stirStrength": 0,
+  "stirRadius": 0.02,
+  "stirDrag": 0,
+  "gravityScale": 0,
+  "driftStrength": 0,
+  "driftScale": 2.2,
+  "driftSpeed": 0,
+  "rippleStrength": 0,
+  "rippleDamping": 0.985,
+  "refraction": 0,
+  "viscosity": 0,
+  "viscosityIterations": 20,
+  "pressureCycles": 2,
+  "light": {
+    "directionDegrees": 225,
+    "shading": 0,
+    "selfShadow": 0,
+    "edgeGlow": 0,
+    "grain": 0.04,
+    "softStudioLight": true,
+    "sheen": 0
+  },
+  "topView": {
+    "surfaceDrag": 0,
+    "marbling": {
+      "palette": ["#2E3A6B", "#A8322D", "#C9942E", "#F2EEE4", "#1F1D1C", "#6F7F5A"],
+      "spreadTime": 0.4,
+      "stylusShift": 30,
+      "combShift": 72,
+      "falloffLength": 40,
+      "falloffBase": 0.5,
+      "combSpacing": 24,
+      "combFalloff": 8,
+      "sheen": 0.04
+    }
+  },
+  "inks": [
+    { "color": "#2E3A6B", "mode": "absorb", "scatterStrength": 0, "weight": 0, "spread": 0 },
+    { "color": "#A8322D", "mode": "absorb", "scatterStrength": 0, "weight": 0, "spread": 0 },
+    { "color": "#C9942E", "mode": "absorb", "scatterStrength": 0, "weight": 0, "spread": 0 },
+    { "color": "#F2EEE4", "mode": "absorb", "scatterStrength": 0, "weight": 0, "spread": 0 }
+  ]
+}
