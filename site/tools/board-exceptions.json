@@ -1128,5 +1128,69 @@
    "dy": 26
   },
   "reason": "on the mobile board the three big captions' tags have margin-top:-40px and sit on top of the description; the site keeps the tags below the text, so each caption is 26 px taller"
+ },
+ {
+  "page": "SiteDownload",
+  "match": "img marbling-ebru",
+  "only": "x ",
+  "reason": "WB7: no image runs edge to edge (owner's instruction); this board still shows the picture full bleed, the site frames it inside the page gutter with rounded corners"
+ },
+ {
+  "page": "MobDownload",
+  "match": "img marbling-ebru",
+  "only": "x ",
+  "reason": "WB7: no image runs edge to edge (owner's instruction); this board still shows the picture full bleed, the site frames it inside the page gutter with rounded corners"
+ },
+ {
+  "page": "SiteColour",
+  "match": "img marbling-ebru",
+  "only": "x ",
+  "reason": "WB7: no image runs edge to edge (owner's instruction); this board still shows the picture full bleed, the site frames it inside the page gutter with rounded corners"
+ },
+ {
+  "page": "MobColour",
+  "match": "img marbling-ebru",
+  "only": "x ",
+  "reason": "WB7: no image runs edge to edge (owner's instruction); this board still shows the picture full bleed, the site frames it inside the page gutter with rounded corners"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"255\"",
+  "reason": "WB7: no image runs edge to edge (owner's instruction); this board still shows the picture full bleed, the site frames it inside the page gutter with rounded corners: the 255 card sits 40 px inside the frame on desktop, 20 px on mobile"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"colours in one bath\"",
+  "reason": "WB7: no image runs edge to edge (owner's instruction); this board still shows the picture full bleed, the site frames it inside the page gutter with rounded corners: the 255 card sits 40 px inside the frame on desktop, 20 px on mobile"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"In marbling every drop",
+  "reason": "WB7: no image runs edge to edge (owner's instruction); this board still shows the picture full bleed, the site frames it inside the page gutter with rounded corners: the 255 card sits 40 px inside the frame on desktop, 20 px on mobile"
+ },
+ {
+  "page": "SiteColour",
+  "match": "box of \"255\"",
+  "reason": "WB7: no image runs edge to edge (owner's instruction); this board still shows the picture full bleed, the site frames it inside the page gutter with rounded corners: the 255 card sits 40 px inside the frame on desktop, 20 px on mobile"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"255\"",
+  "reason": "WB7: no image runs edge to edge (owner's instruction); this board still shows the picture full bleed, the site frames it inside the page gutter with rounded corners: the 255 card sits 40 px inside the frame on desktop, 20 px on mobile"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"colours in one bath\"",
+  "reason": "WB7: no image runs edge to edge (owner's instruction); this board still shows the picture full bleed, the site frames it inside the page gutter with rounded corners: the 255 card sits 40 px inside the frame on desktop, 20 px on mobile"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"In marbling every drop",
+  "reason": "WB7: no image runs edge to edge (owner's instruction); this board still shows the picture full bleed, the site frames it inside the page gutter with rounded corners: the 255 card sits 40 px inside the frame on desktop, 20 px on mobile"
+ },
+ {
+  "page": "MobColour",
+  "match": "box of \"255\"",
+  "reason": "WB7: no image runs edge to edge (owner's instruction); this board still shows the picture full bleed, the site frames it inside the page gutter with rounded corners: the 255 card sits 40 px inside the frame on desktop, 20 px on mobile"
  }
 ]
