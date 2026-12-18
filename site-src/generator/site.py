@@ -95,7 +95,7 @@ def nav(root, current=None):
                      for href, name in NAV + [('download/', 'Download')])
     return f'''<header>
 <nav class="nav glass" aria-label="Main">
-<a class="nav-logo" href="{root or './'}" aria-label="Penda home">{logo()}</a>
+<a class="nav-logo" href="{root or './'}" aria-label="Penda home"><img src="{root}assets/img/symbol-colour.svg" alt="Penda" width="28" height="28"></a>
 <div class="nav-links">{links}</div>
 <div class="nav-end">
 <a class="nav-cta" href="{root}download/">{APPLE}Download</a>

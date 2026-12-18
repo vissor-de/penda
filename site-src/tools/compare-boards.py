@@ -17,7 +17,7 @@ line-height, font-weight, letter-spacing, colour, background, border-radius, gap
 Intentional differences (true facts that replace a board's claims) are listed with their reason in
 site-src/tools/board-exceptions.json; they are reported as accepted and not counted.
 """
-import json, os, re, sys
+import json, os, re, sys, urllib.parse
 from collections import defaultdict
 from playwright.sync_api import sync_playwright
 
@@ -152,6 +152,18 @@ COLLECT = r"""
   return {items, boxes, drawings, width: root.getBoundingClientRect().width / scale, scrollWidth: document.documentElement.scrollWidth};
 }
 """
+
+SVG_IMGS = r"""() => [...document.querySelectorAll('img')].filter(i => /\.svg$/i.test(new URL(i.currentSrc || i.src).pathname)).map(i => i.currentSrc || i.src)"""
+STAND_IN = r"""(list) => {
+  const imgs = [...document.querySelectorAll('img')].filter(i => /\.svg$/i.test(new URL(i.currentSrc || i.src).pathname));
+  for (const [i, text] of list) {
+    const img = imgs[i], doc = new DOMParser().parseFromString(text, 'image/svg+xml'), svg = document.importNode(doc.documentElement, true);
+    const cs = getComputedStyle(img);
+    for (const p of ['display', 'width', 'height', 'margin', 'position', 'left', 'top', 'right', 'bottom', 'flex', 'vertical-align']) svg.style.setProperty(p, cs.getPropertyValue(p));
+    svg.setAttribute('data-from-img', img.getAttribute('src'));
+    img.replaceWith(svg);
+  }
+}"""
 
 def img_name(src):
     m = re.search(r'([0-9a-f]{32})', src)
@@ -324,6 +336,14 @@ def main():
             page.goto(url); page.evaluate('document.fonts.ready')
             page.evaluate("""() => document.querySelectorAll('img[loading=lazy]').forEach(i => i.loading = 'eager')""")
             page.wait_for_load_state('load'); page.wait_for_timeout(150)
+            # An <img> of an SVG file draws that SVG: stand it in inline at the image's place and size and
+            # measure it as a drawing, so it pairs with an inline board <svg> (same box, same shapes).
+            svgs = page.evaluate(SVG_IMGS)
+            stand_ins = []
+            for i, src in enumerate(svgs):
+                path = urllib.parse.unquote(urllib.parse.urlparse(src).path)
+                if os.path.isfile(path): stand_ins.append((i, open(path, encoding='utf-8').read()))
+            page.evaluate(STAND_IN, stand_ins)
             data = page.evaluate(COLLECT, scale); page.close(); return data
         if widths:
             for w in widths:

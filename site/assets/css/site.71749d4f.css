@@ -103,7 +103,7 @@ ol, ul { padding: 0; list-style: none; }
 /* ---------- Nav ---------- */
 .nav { height: 64px; margin: 24px clamp(42px, 5.45vw, 60px) 0; padding: 0 8px 0 22px; border-radius: var(--r-xl); display: flex; align-items: center; gap: var(--gap-sm); position: relative; z-index: 5; }
 .nav-logo { width: 120px; display: flex; align-items: center; }
-.nav-logo svg { width: 28px; height: 28px; }
+.nav-logo img { display: block; width: 28px; height: 28px; }
 .nav-links { flex: 1; display: flex; justify-content: center; gap: clamp(28px, 3.64vw, 40px); }
 .nav-links a { color: var(--muted); font-size: var(--t-ui); font-weight: 500; }
 .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--fg); }
@@ -325,7 +325,7 @@ source { display: none; }
   .btn-row { flex-direction: column; gap: 8px; }
 
   .nav { height: 56px; margin: 12px 14px 0; padding: 0 6px 0 16px; border-radius: var(--r-lg); gap: 8px; }
-  .nav-logo svg { width: 24px; height: 24px; }
+  .nav-logo img { width: 24px; height: 24px; }
   .nav-links { display: none; }
   .nav-end { flex: 1; }
   .nav-cta { height: 40px; padding: 0 15px; border-radius: var(--r-sm); font-size: var(--t-note); gap: 5px; }
