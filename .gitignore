@@ -30,3 +30,4 @@ Penda-sparkle-private-key.txt
 *sparkle-private-key*
 .env
 .env.*
+.wrangler/
