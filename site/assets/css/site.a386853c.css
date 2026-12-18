@@ -149,17 +149,17 @@ ol, ul { padding: 0; list-style: none; }
 .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap-sm); }
 .stat { position: relative; height: 460px; border-radius: var(--r-xl); overflow: hidden; background: var(--card); }
 .stat-wide { grid-column: span 2; container: statcard / inline-size; }
-/* One row of 64 px tiles at least 8 px apart: a card of width c holds n tiles when c - 80 >= 72n - 8. */
-@container statcard (max-width: 863.98px) { .thumbs picture:nth-child(n+11) { display: none; } }
-@container statcard (max-width: 791.98px) { .thumbs picture:nth-child(n+10) { display: none; } }
-@container statcard (max-width: 719.98px) { .thumbs picture:nth-child(n+9) { display: none; } }
-@container statcard (max-width: 647.98px) { .thumbs picture:nth-child(n+8) { display: none; } }
-@container statcard (max-width: 575.98px) { .thumbs picture:nth-child(n+7) { display: none; } }
+/* One row of 64 px tiles at least 4 px apart, spread by space-between: a card of width c holds n tiles when c - 80 >= 68n - 4. */
+@container statcard (max-width: 823.98px) { .thumbs picture:nth-child(n+11) { display: none; } }
+@container statcard (max-width: 755.98px) { .thumbs picture:nth-child(n+10) { display: none; } }
+@container statcard (max-width: 687.98px) { .thumbs picture:nth-child(n+9) { display: none; } }
+@container statcard (max-width: 619.98px) { .thumbs picture:nth-child(n+8) { display: none; } }
+@container statcard (max-width: 551.98px) { .thumbs picture:nth-child(n+7) { display: none; } }
 .stat-text { position: absolute; left: 40px; top: 40px; right: 40px; z-index: 1; }
 .stat-num { font-size: var(--t-stat); line-height: 0.9091; font-weight: 600; letter-spacing: -3.5px; }
 .stat-label { margin-top: 18px; font-size: var(--t-label); line-height: 26px; font-weight: 600; }
 .stat-desc { margin-top: 6px; font-size: var(--t-ui); line-height: 23px; color: var(--muted); max-width: 320px; }
-.thumbs { position: absolute; left: 40px; right: 40px; bottom: 40px; height: 94px; display: grid; grid-template-rows: 94px; grid-auto-flow: column; grid-auto-columns: 64px; column-gap: 8px; justify-content: space-between; }
+.thumbs { position: absolute; left: 40px; right: 40px; bottom: 40px; height: 94px; display: grid; grid-template-rows: 94px; grid-auto-flow: column; grid-auto-columns: 64px; column-gap: 4px; justify-content: space-between; }
 .thumbs picture, .thumbs-m picture { display: contents; }
 .thumbs img { width: 64px; height: 64px; border-radius: var(--r-sm); object-fit: cover; align-self: start; }
 .thumbs img.tall { height: 94px; align-self: end; }
