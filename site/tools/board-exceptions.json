@@ -828,9 +828,9 @@
   "page": "SiteColour",
   "shift": {
    "from_y": 3150,
-   "dy": -168.2
+   "dy": -154.2
   },
-  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments: the library is 168.2 px shorter"
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments: the library is 154.2 px shorter"
  },
  {
   "page": "MobColour",
@@ -1025,14 +1025,6 @@
   "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
  },
  {
-  "page": "MobColour",
-  "shift": {
-   "from_y": 1900,
-   "dy": -284.1
-  },
-  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments: the library is 284.1 px shorter"
- },
- {
   "page": "SiteColour",
   "match": "\"Gold\"",
   "reason": "the chips name pigments that the material really uses (India ink, Crimson, Gold, Teal)"
@@ -1130,67 +1122,11 @@
   "reason": "on the mobile board the three big captions' tags have margin-top:-40px and sit on top of the description; the site keeps the tags below the text, so each caption is 26 px taller"
  },
  {
-  "page": "SiteDownload",
-  "match": "img marbling-ebru",
-  "only": "x ",
-  "reason": "WB7: no image runs edge to edge (owner's instruction); this board still shows the picture full bleed, the site frames it inside the page gutter with rounded corners"
- },
- {
-  "page": "MobDownload",
-  "match": "img marbling-ebru",
-  "only": "x ",
-  "reason": "WB7: no image runs edge to edge (owner's instruction); this board still shows the picture full bleed, the site frames it inside the page gutter with rounded corners"
- },
- {
   "page": "SiteColour",
-  "match": "img marbling-ebru",
-  "only": "x ",
-  "reason": "WB7: no image runs edge to edge (owner's instruction); this board still shows the picture full bleed, the site frames it inside the page gutter with rounded corners"
- },
- {
-  "page": "MobColour",
-  "match": "img marbling-ebru",
-  "only": "x ",
-  "reason": "WB7: no image runs edge to edge (owner's instruction); this board still shows the picture full bleed, the site frames it inside the page gutter with rounded corners"
- },
- {
-  "page": "SiteColour",
-  "match": "\"255\"",
-  "reason": "WB7: no image runs edge to edge (owner's instruction); this board still shows the picture full bleed, the site frames it inside the page gutter with rounded corners: the 255 card sits 40 px inside the frame on desktop, 20 px on mobile"
- },
- {
-  "page": "SiteColour",
-  "match": "\"colours in one bath\"",
-  "reason": "WB7: no image runs edge to edge (owner's instruction); this board still shows the picture full bleed, the site frames it inside the page gutter with rounded corners: the 255 card sits 40 px inside the frame on desktop, 20 px on mobile"
- },
- {
-  "page": "SiteColour",
-  "match": "\"In marbling every drop",
-  "reason": "WB7: no image runs edge to edge (owner's instruction); this board still shows the picture full bleed, the site frames it inside the page gutter with rounded corners: the 255 card sits 40 px inside the frame on desktop, 20 px on mobile"
- },
- {
-  "page": "SiteColour",
-  "match": "box of \"255\"",
-  "reason": "WB7: no image runs edge to edge (owner's instruction); this board still shows the picture full bleed, the site frames it inside the page gutter with rounded corners: the 255 card sits 40 px inside the frame on desktop, 20 px on mobile"
- },
- {
-  "page": "MobColour",
-  "match": "\"255\"",
-  "reason": "WB7: no image runs edge to edge (owner's instruction); this board still shows the picture full bleed, the site frames it inside the page gutter with rounded corners: the 255 card sits 40 px inside the frame on desktop, 20 px on mobile"
- },
- {
-  "page": "MobColour",
-  "match": "\"colours in one bath\"",
-  "reason": "WB7: no image runs edge to edge (owner's instruction); this board still shows the picture full bleed, the site frames it inside the page gutter with rounded corners: the 255 card sits 40 px inside the frame on desktop, 20 px on mobile"
- },
- {
-  "page": "MobColour",
-  "match": "\"In marbling every drop",
-  "reason": "WB7: no image runs edge to edge (owner's instruction); this board still shows the picture full bleed, the site frames it inside the page gutter with rounded corners: the 255 card sits 40 px inside the frame on desktop, 20 px on mobile"
- },
- {
-  "page": "MobColour",
-  "match": "box of \"255\"",
-  "reason": "WB7: no image runs edge to edge (owner's instruction); this board still shows the picture full bleed, the site frames it inside the page gutter with rounded corners: the 255 card sits 40 px inside the frame on desktop, 20 px on mobile"
+  "drawings": [
+   2500,
+   2960
+  ],
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments: its swatches follow the real twelve, in two rows under a longer lead"
  }
 ]

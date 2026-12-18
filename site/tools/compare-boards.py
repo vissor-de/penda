@@ -46,9 +46,9 @@ COLLECT = r"""
   const ox = root.getBoundingClientRect().left + scrollX;
   const items = [];
   const norm = s => s.replace(/\s+/g, ' ').trim();
-  const visible = el => {
+  const visible = (el, min = 0.5) => {
     const r = el.getBoundingClientRect();
-    if (r.width < 0.5 || r.height < 0.5) return false;
+    if (r.width < min * scale || r.height < min * scale) return false;
     for (let e = el; e && e !== document.documentElement; e = e.parentElement) {
       const cs = getComputedStyle(e);
       if (cs.visibility === 'hidden' || cs.display === 'none' || parseFloat(cs.opacity) === 0) return false;
@@ -104,7 +104,52 @@ COLLECT = r"""
     if (L === Infinity) continue;
     items.push({kind: 'text', key, rect: box({left: L, top: T, width: R - L, height: B - T}), style: style(el, false), box: addBox(boxOf(el)), tag: el.tagName.toLowerCase()});
   }
-  return {items, boxes, width: root.getBoundingClientRect().width / scale, scrollWidth: document.documentElement.scrollWidth};
+  // Drawings: every outermost <svg>, and every element that paints a background (cards, gradients,
+  // glows, skeleton boxes, markers, chips). Each needs a counterpart at the same place and size.
+  const drawings = [];
+  const hide = document.createElement('style'); hide.textContent = '[data-cb-pseudo]::before, [data-cb-pseudo]::after { display: none !important; }'; document.head.appendChild(hide);
+  const SHAPES = 'path,circle,ellipse,line,rect,polygon,polyline,text,use,image';
+  const inDefs = n => n.closest('defs,clipPath,mask,pattern,symbol,marker,linearGradient,radialGradient,filter');
+  for (const el of root.querySelectorAll('*')) {
+    if (el.tagName === 'IMG' || el.closest('style') || el.closest('script')) continue;
+    if (el.tagName.toLowerCase() === 'svg') {
+      if (el.parentElement && el.parentElement.closest('svg')) continue;
+      if (!visible(el)) continue;
+      const R = el.getBoundingClientRect();
+      const shapes = [...el.querySelectorAll(SHAPES)].filter(n => !inDefs(n));
+      const shown = shapes.filter(n => { const r = n.getBoundingClientRect(); return (r.width > 0 || r.height > 0) && r.right > R.left && r.left < R.right && r.bottom > R.top && r.top < R.bottom; });
+      drawings.push({kind: 'svg', rect: box(R), shapes: shapes.length, shown: shown.length});
+      continue;
+    }
+    if (el.closest('svg') || el === root || el === document.body) continue;
+    // ::before and ::after paint too (overlays, fades, dots). They cannot be measured directly: stand
+    // each in with a real span of the same computed style, measure it, and take the stand-ins out again.
+    const pseudos = ['::before', '::after'].map(ps => [ps, getComputedStyle(el, ps)]).filter(([, c]) => c.content !== 'none' && c.display !== 'none');
+    if (pseudos.length && pseudos.some(([, c]) => c.backgroundColor !== 'rgba(0, 0, 0, 0)' || c.backgroundImage !== 'none') && visible(el, 0)) {
+      const subs = pseudos.map(([ps, c]) => {
+        const sp = document.createElement('span');
+        for (const prop of c) sp.style.setProperty(prop, c.getPropertyValue(prop));
+        const m = c.content.match(/^"(.*)"$/); if (m) sp.textContent = m[1];
+        if (ps === '::before') el.insertBefore(sp, el.firstChild); else el.appendChild(sp);
+        return [sp, c];
+      });
+      el.setAttribute('data-cb-pseudo', '');
+      for (const [sp, c] of subs) {
+        if (c.backgroundColor === 'rgba(0, 0, 0, 0)' && c.backgroundImage === 'none') continue;
+        const r = sp.getBoundingClientRect();
+        if (r.width > 0 && r.height > 0) drawings.push({kind: 'bg', rect: box(r), paint: c.backgroundImage === 'none' ? 'colour' : (c.backgroundImage.includes('url(') ? 'picture' : 'gradient')});
+      }
+      for (const [sp] of subs) sp.remove();
+      el.removeAttribute('data-cb-pseudo');
+    }
+    const cs = getComputedStyle(el);
+    const bgi = cs.backgroundImage;
+    if (cs.backgroundColor === 'rgba(0, 0, 0, 0)' && bgi === 'none') continue;
+    if (!visible(el, 0.1)) continue;
+    drawings.push({kind: 'bg', rect: box(el.getBoundingClientRect()), paint: bgi === 'none' ? 'colour' : (bgi.includes('url(') ? 'picture' : 'gradient')});
+  }
+  hide.remove();
+  return {items, boxes, drawings, width: root.getBoundingClientRect().width / scale, scrollWidth: document.documentElement.scrollWidth};
 }
 """
 
@@ -161,14 +206,20 @@ def shifted(rect, shifts):
 
 def compare(board, site, exceptions):
     shifts = [e['shift'] for e in exceptions if 'shift' in e]
+    regions = [e for e in exceptions if 'drawings' in e]   # {"drawings": [y0, y1]}: board drawings in that band
     exceptions = [e for e in exceptions if 'match' in e]
     bk, sk = keyed(board), keyed(site)
     lines, accepted = [], []
     box_pairs = {}
+    text_boxes = {}   # label -> the board boxes its text sits in
+    text_rects = {}   # label -> the board rects of its text
     for k in list(bk) + [k for k in sk if k not in bk]:
         bl, sl = bk.get(k, []), sk.get(k, [])
         label = ('img ' + k[1]) if k[0] == 'img' else short(k[1])
         for i in range(max(len(bl), len(sl))):
+            if i < len(bl):
+                text_rects.setdefault(label, []).append(bl[i]['rect'])
+                if bl[i]['box'] is not None: text_boxes.setdefault(label, []).append(board['boxes'][str(bl[i]['box'])]['rect'])
             if i >= len(sl): lines.append((label, 'missing on page')); continue
             if i >= len(bl): lines.append((label, 'not on board')); continue
             a, b = bl[i], sl[i]
@@ -183,9 +234,51 @@ def compare(board, site, exceptions):
         A, B = board['boxes'][str(ba)], site['boxes'][str(sa)]
         d = rect_diff(shifted(A['rect'], shifts), B['rect']) + style_diffs(A['style'], B['style'])
         if d: lines.append(('box of ' + label, ', '.join(d)))
+    # Drawings: each board drawing needs one on the page of the same kind, place and size, and an SVG
+    # the same number of shapes, as many of them inside its viewport.
+    used = set()
+    for d in board.get('drawings', []):
+        r = shifted(d['rect'], shifts)
+        hit = None
+        for j, e in enumerate(site.get('drawings', [])):
+            if j in used or e['kind'] != d['kind']: continue
+            if d['kind'] == 'bg' and e['paint'] != d['paint']: continue
+            if all(abs(p - q) <= POS_TOL for p, q in zip(r, e['rect'])): hit = j; break
+        label = 'drawing %s%s at %.0f,%.0f %.0fx%.0f' % (d['kind'], ' (%s)' % d['paint'] if d['kind'] == 'bg' else ' (%d shapes)' % d['shapes'], d['rect'][0], d['rect'][1], d['rect'][2], d['rect'][3])
+        if hit is None:
+            near = sorted((abs(e['rect'][0] - r[0]) + abs(e['rect'][1] - r[1]) + abs(e['rect'][2] - r[2]) + abs(e['rect'][3] - r[3]), j) for j, e in enumerate(site.get('drawings', [])))
+            hint = ''
+            if near and near[0][0] < 60:
+                e = site['drawings'][near[0][1]]
+                hint = ' (nearest: %s%s at %.0f,%.0f %.0fx%.0f)' % (e['kind'], ' ' + e.get('paint', ''), *e['rect'])
+            lines.append((label, 'missing on page' + hint, d['rect'][1], d['rect'])); continue
+        used.add(hit); e = site['drawings'][hit]
+        if d['kind'] == 'svg':
+            if e['shapes'] != d['shapes']: lines.append((label, 'shapes %d->%d' % (d['shapes'], e['shapes']), d['rect'][1], d['rect']))
+            elif e['shown'] != d['shown']: lines.append((label, 'shapes in view %d->%d' % (d['shown'], e['shown']), d['rect'][1], d['rect']))
     kept = []
-    for label, what in lines:
+    # A drawing in the box of an accepted text (a chip, a pill, a card) moves and sizes with that text.
+    inside = lambda r, R: r[0] >= R[0] - POS_TOL and r[1] >= R[1] - POS_TOL and r[0] + r[2] <= R[0] + R[2] + POS_TOL and r[1] + r[3] <= R[1] + R[3] + POS_TOL
+    accepted_boxes = []
+    for line in lines:
+        if len(line) > 2: continue
+        label, what = line
         reason = next((e['reason'] for e in exceptions if e['match'] in label and e.get('only', what) in what), None)
+        if reason: accepted_boxes += [(R, reason) for R in text_boxes.get(label, []) + text_rects.get(label, [])]
+    # A drawing that holds an accepted text (its pill or card) is accepted with it, and so is what it holds.
+    for line in sorted((l for l in lines if len(l) > 3), key=lambda l: -l[3][2] * l[3][3]):
+        r = line[3]
+        why = next((w for R, w in accepted_boxes if inside(R, r) and R[2] * R[3] < r[2] * r[3] and r[2] * r[3] < 4 * max(R[2] * R[3], 1) * 25), None)
+        if why: accepted_boxes.append((r, why))
+    for line in lines:
+        label, what = line[0], line[1]
+        y = line[2] if len(line) > 2 else None
+        reason = next((e['reason'] for e in exceptions if e['match'] in label and e.get('only', what) in what), None)
+        if reason is None and y is not None:
+            r = line[3]
+            reason = next((why for R, why in accepted_boxes if inside(r, R)), None)
+        if reason is None and y is not None:
+            reason = next((e['reason'] for e in regions if e['drawings'][0] <= y <= e['drawings'][1]), None)
         (accepted if reason else kept).append((label, what, reason))
     return kept, accepted
 
