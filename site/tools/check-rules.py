@@ -6,7 +6,7 @@ text-transform: uppercase, and box-shadow."""
 import os, re, sys
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-COPYRIGHT = '© 2026 <a href="https://vissor.de">Vissor</a>.'
+COPYRIGHT = '© 2026 <a href="https://vissor.de">Vissor</a>, Penda. All rights reserved.'
 fails = []
 
 def rel(f): return os.path.relpath(f, SITE)
