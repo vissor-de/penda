@@ -43,7 +43,8 @@ APPLE = icon(['M8.286 7.008c-3.216 0 -4.286 3.23 -4.286 5.92c0 3.229 2.143 8.072
 ARROW = icon(['M5 12l14 0', 'M13 18l6 -6', 'M13 6l6 6'])
 MENU = icon(['M4 8h16', 'M4 16h16'])
 
-RELEASES = 'https://github.com/vissor-de/penda/releases/latest'
+# Download for Mac starts the download: every release carries its DMG under this fixed name (docs/RELEASING.md).
+DMG = 'https://github.com/vissor-de/penda/releases/latest/download/Penda.dmg'
 SOURCE = 'https://github.com/vissor-de/penda'
 
 # ---------- Shared head, nav and footer ----------
@@ -118,7 +119,7 @@ def footer(root, closing='watercolour-glaze', with_chips=True):
 <div class="closing-in">{logo()}
 <h2>Paint something real tonight.</h2>
 <p>Free and open source. Runs on any Mac with Apple silicon.</p>
-<div class="btn-row"><a class="btn btn-primary" href="{root}download/">{APPLE}Download for Mac</a><a class="btn btn-secondary" href="{root}materials/">See the materials</a></div>
+<div class="btn-row"><a class="btn btn-primary" href="{DMG}">{APPLE}Download for Mac</a><a class="btn btn-secondary" href="{root}materials/">See the materials</a></div>
 </div>
 </div>
 '''
@@ -184,7 +185,7 @@ home += f'''<main id="main">
 <section class="intro" aria-labelledby="title">
 <h1 id="title">Real ink.<br class="only-m"> Your hands.</h1>
 <p class="lead"><span class="only-d">A painting studio for the Mac where water, oil, honey and marbling paint move like the real thing. Paint with a mouse, a trackpad, or just your hands in the air.</span><span class="only-m">A painting studio for the Mac where water, oil, honey and marbling paint move like the real thing.</span></p>
-<div class="btn-row"><a class="btn btn-primary" href="download/">{APPLE}Download for Mac</a><a class="btn btn-secondary" href="materials/">See the materials</a></div>
+<div class="btn-row"><a class="btn btn-primary" href="{DMG}">{APPLE}Download for Mac</a><a class="btn btn-secondary" href="materials/">See the materials</a></div>
 </section>
 <div class="hero" role="img" aria-label="Penda on a MacBook, oil on water on the screen, painted by two hands in the air in front of the camera">
 <div class="hero-in" aria-hidden="true">
@@ -268,8 +269,8 @@ dl += f'''<main id="main">
 {logo()}
 <h1 id="title">Download Penda.</h1>
 <p class="lead">The full studio for the Mac: every material, your hands, any colour, and print-ready export.</p>
-<div class="btn-row"><a class="btn btn-primary" href="{RELEASES}">{APPLE}Download for Mac</a></div>
-<p class="dl-meta">Free and open source, GPL-3.0. Version 1.0.0. macOS 26 or later. Apple silicon. 8.4 MB. <a href="{SOURCE}">Source</a>.</p>
+<div class="btn-row"><a class="btn btn-primary" href="{DMG}">{APPLE}Download for Mac</a></div>
+<p class="dl-meta">Free and <a href="{SOURCE}">open source on GitHub</a>, GPL-3.0. Version 1.0.0. macOS 26 or later. Apple silicon. 8.4 MB.</p>
 </section>
 <div class="dl-picture">{picture('marbling-ebru', 'Marbling painted in Penda', '', '(max-width: 767.98px) 100vw, (max-width: 1440px) 89vw, 1280px', '../')}</div>
 <section class="dl-section" aria-labelledby="minute">

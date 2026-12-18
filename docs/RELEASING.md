@@ -16,7 +16,13 @@ b. **DMG.** Run `scripts/make-dmg.sh`. It builds Release, signs ad hoc with the 
 
 c. **Appcast.** Run `scripts/make-appcast.sh dist/Penda-<version>.dmg`. It signs the update with the key in your Keychain and writes `dist/appcast.xml`, with download links to `releases/download/v<version>/`. If the Keychain asks to allow `generate_appcast` (a script cannot answer), sign from the backup instead: `SPARKLE_KEY_FILE=~/Desktop/Penda-sparkle-private-key.txt scripts/make-appcast.sh dist/Penda-<version>.dmg` (RP3 did). The script fails if the appcast has no EdDSA signature.
 
-d. **GitHub release.** Create the release `v<version>` on https://github.com/vissor-de/penda and attach both `Penda-<version>.dmg` and `appcast.xml`. The app reads `releases/latest/download/appcast.xml`, so every release carries its own appcast. Paste the version's notes from `CHANGELOG.md`. From the command line: `gh release create v<version> dist/Penda-<version>.dmg dist/appcast.xml --title "Penda <version>" --notes-file <the version's CHANGELOG entry>`. Then check `curl -sIL https://github.com/vissor-de/penda/releases/latest/download/appcast.xml` ends in 200, and that the uploaded DMG's SHA-256 matches `dist/`.
+d. **GitHub release.** Create the release `v<version>` on https://github.com/vissor-de/penda and attach three files: `Penda-<version>.dmg`, a byte-identical copy of it named `Penda.dmg`, and `appcast.xml`. The app reads `releases/latest/download/appcast.xml`, so every release carries its own appcast. The website's Download for Mac buttons link to `releases/latest/download/Penda.dmg`, so every release also carries the DMG under that fixed name. Keep the copy out of `dist/`: `generate_appcast` reads every DMG in `dist/` and would list it as a second update. Paste the version's notes from `CHANGELOG.md`. From the command line:
+
+```bash
+STABLE="$(mktemp -d)/Penda.dmg" && cp dist/Penda-<version>.dmg "$STABLE" && gh release create v<version> dist/Penda-<version>.dmg "$STABLE" dist/appcast.xml --title "Penda <version>" --notes-file <the version's CHANGELOG entry>
+```
+
+   Then check that `curl -sIL https://github.com/vissor-de/penda/releases/latest/download/appcast.xml` and `curl -sIL https://github.com/vissor-de/penda/releases/latest/download/Penda.dmg` both end in 200, that the second reports the DMG's size, and that both uploaded DMGs' SHA-256 match `dist/Penda-<version>.dmg` (`gh release view v<version> --json assets` lists each asset's digest).
 
 e. **Push.** Commit and push the release's changes (version in `app/project.yml`, `CHANGELOG.md`).
 

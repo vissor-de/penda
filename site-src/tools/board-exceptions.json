@@ -95,18 +95,13 @@
  },
  {
   "page": "SiteDownload",
-  "match": "\"Free and open source. Version 1.0. macOS 26",
-  "reason": "WB1 brief: the Download page states Version 1.0.0, macOS 26 or later, Apple silicon, the real DMG size (8.4 MB), GPL-3.0 and a source link"
+  "match": "\"Free and open source on GitHub. Version 1.0.",
+  "reason": "WB1 brief: the Download page states Version 1.0.0, macOS 26 or later, Apple silicon, the real DMG size (8.4 MB), GPL-3.0; the source link is the board's \"open source on GitHub\""
  },
  {
   "page": "SiteDownload",
-  "match": "\"Free and open source, GPL-3.0. Version 1.0.0.",
-  "reason": "WB1 brief: the Download page states Version 1.0.0, macOS 26 or later, Apple silicon, the real DMG size (8.4 MB), GPL-3.0 and a source link"
- },
- {
-  "page": "SiteDownload",
-  "match": "\"Source\"",
-  "reason": "WB1 brief: the Download page states Version 1.0.0, macOS 26 or later, Apple silicon, the real DMG size (8.4 MB), GPL-3.0 and a source link"
+  "match": "\"Free and open source on GitHub, GPL-3.0.",
+  "reason": "WB1 brief: the Download page states Version 1.0.0, macOS 26 or later, Apple silicon, the real DMG size (8.4 MB), GPL-3.0; the source link is the board's \"open source on GitHub\""
  },
  {
   "page": "SiteDownload",
@@ -194,18 +189,13 @@
  },
  {
   "page": "MobDownload",
-  "match": "\"Free and open source. Version 1.0. macOS 26",
-  "reason": "WB1 brief: the Download page states Version 1.0.0, macOS 26 or later, Apple silicon, the real DMG size (8.4 MB), GPL-3.0 and a source link"
+  "match": "\"Free and open source on GitHub. Version 1.0.",
+  "reason": "WB1 brief: the Download page states Version 1.0.0, macOS 26 or later, Apple silicon, the real DMG size (8.4 MB), GPL-3.0; the source link is the board's \"open source on GitHub\""
  },
  {
   "page": "MobDownload",
-  "match": "\"Free and open source, GPL-3.0. Version 1.0.0.",
-  "reason": "WB1 brief: the Download page states Version 1.0.0, macOS 26 or later, Apple silicon, the real DMG size (8.4 MB), GPL-3.0 and a source link"
- },
- {
-  "page": "MobDownload",
-  "match": "\"Source\"",
-  "reason": "WB1 brief: the Download page states Version 1.0.0, macOS 26 or later, Apple silicon, the real DMG size (8.4 MB), GPL-3.0 and a source link"
+  "match": "\"Free and open source on GitHub, GPL-3.0.",
+  "reason": "WB1 brief: the Download page states Version 1.0.0, macOS 26 or later, Apple silicon, the real DMG size (8.4 MB), GPL-3.0; the source link is the board's \"open source on GitHub\""
  },
  {
   "page": "MobDownload",
@@ -1128,5 +1118,11 @@
    2960
   ],
   "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments: its swatches follow the real twelve, in two rows under a longer lead"
+ },
+ {
+  "page": "SiteDownload",
+  "match": "\"open source on GitHub\"",
+  "only": "x ",
+  "reason": "WB1 brief: the Download page states Version 1.0.0, macOS 26 or later, Apple silicon, the real DMG size (8.4 MB), GPL-3.0; the source link is the board's \"open source on GitHub\": the line is centred and longer with the real facts, so its link starts further left"
  }
 ]

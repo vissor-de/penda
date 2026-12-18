@@ -1,5 +1,5 @@
 # WB2: the nine inner pages. Run by build.py (exec), so head, nav, footer, write, picture, logo,
-# icon, APPLE, ARROW, SOURCE, RELEASES, sheet, illus, board, lib and escape are in scope.
+# icon, APPLE, ARROW, SOURCE, DMG, sheet, illus, board, lib and escape are in scope.
 import re as _re
 
 LICENCE = 'https://github.com/vissor-de/penda/blob/main/LICENSE'
