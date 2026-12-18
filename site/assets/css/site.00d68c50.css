@@ -72,9 +72,9 @@
 }
 
 /* ---------- Fonts ---------- */
-@font-face { font-family: Geist; src: url(../fonts/Geist-Regular.woff2) format("woff2"); font-weight: 400; font-display: swap; }
-@font-face { font-family: Geist; src: url(../fonts/Geist-Medium.woff2) format("woff2"); font-weight: 500; font-display: swap; }
-@font-face { font-family: Geist; src: url(../fonts/Geist-SemiBold.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: Geist; src: url(../fonts/Geist-Regular.67134cb0.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: Geist; src: url(../fonts/Geist-Medium.da21ed62.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: Geist; src: url(../fonts/Geist-SemiBold.8f6d7e7e.woff2) format("woff2"); font-weight: 600; font-display: swap; }
 
 /* ---------- Base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
@@ -970,3 +970,52 @@ ol, ul { padding: 0; list-style: none; }
 .n43{width:12.5px;height:12.5px;border-radius:50%;background:#FFB38A;display:block}
 .n44{position:absolute;right:32px;bottom:32px;width:80px;height:80px;border-radius:40px;background:#191A1E;display:flex;align-items:center;justify-content:center}
 .n45{width:36px;height:36px;display:block;flex:none}
+/* Per-element values (positions, sizes, colours) */
+.x1{left:calc(var(--d) * 279);top:calc(var(--d) * 422)}
+.x2{left:calc(var(--d) * 297);top:calc(var(--d) * 430.5)}
+.x3{left:calc(var(--d) * 372);top:calc(var(--d) * 403);width:calc(var(--d) * 380)}
+.x4{left:calc(var(--d) * 784.5);top:calc(var(--d) * 329)}
+.x5{left:calc(var(--d) * 802.5);top:calc(var(--d) * 337.5)}
+.x6{left:calc(var(--d) * 877.5);top:calc(var(--d) * 310);width:calc(var(--d) * 350)}
+.x7{left:calc(var(--d) * 823);top:calc(var(--d) * 610)}
+.x8{left:calc(var(--d) * 748);top:calc(var(--d) * 618.5)}
+.x9{left:calc(var(--d) * 428);top:calc(var(--d) * 591);width:calc(var(--d) * 320)}
+.x10{left:calc(var(--d) * 423);top:calc(var(--d) * 436.5)}
+.x11{left:calc(var(--d) * 441);top:calc(var(--d) * 445)}
+.x12{left:calc(var(--d) * 516);top:calc(var(--d) * 417.5);width:calc(var(--d) * 450)}
+.x13{left:calc(var(--d) * 1229);top:calc(var(--d) * 315)}
+.x14{left:calc(var(--d) * 1154);top:calc(var(--d) * 323.5)}
+.x15{left:calc(var(--d) * 774);top:calc(var(--d) * 296);width:calc(var(--d) * 380)}
+.x16{left:calc(var(--d) * 279);top:calc(var(--d) * 566)}
+.x17{left:calc(var(--d) * 297);top:calc(var(--d) * 574.5)}
+.x18{left:calc(var(--d) * 372);top:calc(var(--d) * 547);width:calc(var(--d) * 350)}
+.x19{left:calc(var(--d) * 667.5);top:calc(var(--d) * 136.5)}
+.x20{left:calc(var(--d) * 685.5);top:calc(var(--d) * 145)}
+.x21{left:calc(var(--d) * 760.5);top:calc(var(--d) * 117.5);width:calc(var(--d) * 380)}
+.x22{aspect-ratio:1440 / 780;--w:1440}
+.x23{aspect-ratio:350 / 410;--w:350}
+.x24{aspect-ratio:1440 / 750;--w:1440}
+.x25{aspect-ratio:390 / 292;--w:390}
+.x26{--c:#1F3A68}
+.x27{--c:#B23A2E}
+.x28{--c:#E3A21A}
+.x29{--c:#2F6B4F}
+.x30{aspect-ratio:1440 / 783.5;--w:1440}
+.x31{aspect-ratio:350 / 196.5;--w:350}
+.x32{--c:#2A3F9E}
+.x33{--c:#B3263E}
+.x34{--c:#C27A2C}
+.x35{--c:#FAF9F4}
+.x36{--c:#8A3B1F}
+.x37{--c:#2A7AB8}
+.x38{--c:#0F4C81}
+.x39{--c:#4E7A2A}
+.x40{--c:#C2185B}
+.x41{--c:#E8B21C}
+.x42{--c:#3E4A57}
+.x43{--c:#FFFFFF}
+.x44{--c:#F7F5F0}
+.x45{--c:#EFE6D2}
+.x46{--c:#C9A27A}
+.x47{--c:#3A3F47}
+.x48{--c:#0B0D12}

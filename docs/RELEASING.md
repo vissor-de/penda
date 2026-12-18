@@ -21,3 +21,16 @@ d. **GitHub release.** Create the release `v<version>` on https://github.com/vis
 e. **Push.** Commit and push the release's changes (version in `app/project.yml`, `CHANGELOG.md`).
 
 For the next version, raise `MARKETING_VERSION` and `CURRENT_PROJECT_VERSION` in `app/project.yml` before step b.
+
+## Website
+
+penda.pro lives in `site/` and is deployed to Cloudflare Pages (project `penda`). After each app release:
+
+1. Update `/releases/` (`site/releases/index.html`) with the new version's notes from CHANGELOG.md, its date and its GitHub release link.
+2. Update the Download page (`site/download/index.html`): the version number and the DMG size, in the page text and in its description meta tags.
+3. Run `python3 site/tools/check-links.py` and `python3 site/tools/check-rules.py`.
+4. Deploy from the repository root:
+
+```bash
+npx wrangler pages deploy site --project-name penda --branch main
+```

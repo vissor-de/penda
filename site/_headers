@@ -1,0 +1,58 @@
+# Cloudflare Pages headers. Cache-Control is set per path only once: Pages joins repeated headers with commas.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+
+# Asset names carry content hashes, so they never change in place.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# HTML: always revalidated.
+/
+  Cache-Control: public, max-age=0, must-revalidate
+/download/
+  Cache-Control: public, max-age=0, must-revalidate
+/materials/
+  Cache-Control: public, max-age=0, must-revalidate
+/hands/
+  Cache-Control: public, max-age=0, must-revalidate
+/colour/
+  Cache-Control: public, max-age=0, must-revalidate
+/export/
+  Cache-Control: public, max-age=0, must-revalidate
+/requirements/
+  Cache-Control: public, max-age=0, must-revalidate
+/releases/
+  Cache-Control: public, max-age=0, must-revalidate
+/help/
+  Cache-Control: public, max-age=0, must-revalidate
+/privacy/
+  Cache-Control: public, max-age=0, must-revalidate
+/terms/
+  Cache-Control: public, max-age=0, must-revalidate
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+/404.html
+  Cache-Control: public, max-age=0, must-revalidate
+/download/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+/materials/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+/hands/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+/colour/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+/export/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+/requirements/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+/releases/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+/help/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+/privacy/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+/terms/index.html
+  Cache-Control: public, max-age=0, must-revalidate
