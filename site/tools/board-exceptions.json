@@ -1,0 +1,1132 @@
+[
+ {
+  "page": "*",
+  "match": "\"© 2026 Vissor UG (haftungsbeschränkt)",
+  "reason": "footer line set by the owner after WB3: © 2026 Vissor, Penda. All rights reserved."
+ },
+ {
+  "page": "*",
+  "match": "\"© 2026 Vissor, Penda. All rights reserved.\"",
+  "reason": "footer line set by the owner after WB3"
+ },
+ {
+  "page": "*",
+  "match": "\"Vissor\"",
+  "reason": "the Vissor link sits inside the owner's footer line, so it moves with it"
+ },
+ {
+  "page": "*",
+  "match": "\"Penda 1.0 for macOS 26\"",
+  "only": "y ",
+  "reason": "on mobile the owner's footer line is one line shorter than the board's"
+ },
+ {
+  "page": "*",
+  "match": "\"Skip to content\"",
+  "reason": "accessibility skip link, off screen until it has keyboard focus; not drawn on the boards"
+ },
+ {
+  "page": "SiteTerms",
+  "match": "\"Penda is made by Vissor",
+  "reason": "company named Vissor at the owner's request after WB3"
+ },
+ {
+  "page": "SiteTerms",
+  "match": "\"legal notice\"",
+  "only": "x ",
+  "reason": "the link sits in the shorter company sentence"
+ },
+ {
+  "page": "SiteTerms",
+  "shift": {
+   "from_y": 1150,
+   "dy": -31
+  },
+  "reason": "the shorter company sentence is one line shorter"
+ },
+ {
+  "page": "SitePrivacy",
+  "match": "\"Your paintings are saved",
+  "reason": "true for Penda 1.0 (WB2 privacy facts, verified in project.yml, Updates.swift and Sparkle 2.11.0): the board text was not accurate: paintings are kept in Penda's library and exports go where you choose"
+ },
+ {
+  "page": "SitePrivacy",
+  "match": "\"Penda works without an account",
+  "reason": "board sentence replaced by the WB2 statement: no account, no analytics, no tracking"
+ },
+ {
+  "page": "SitePrivacy",
+  "match": "\"No account, no analytics, no tracking",
+  "reason": "WB2 statement: no account, no analytics, no tracking"
+ },
+ {
+  "page": "SitePrivacy",
+  "match": "\"To check for updates",
+  "reason": "true for Penda 1.0 (WB2 privacy facts, verified in project.yml, Updates.swift and Sparkle 2.11.0): the board text was not accurate: the request carries only the app version"
+ },
+ {
+  "page": "SitePrivacy",
+  "match": "\"Once a day, Penda looks for a new release",
+  "reason": "true for Penda 1.0 (WB2 privacy facts, verified in project.yml, Updates.swift and Sparkle 2.11.0): the board text was not accurate: the request carries only the app version"
+ },
+ {
+  "page": "SitePrivacy",
+  "match": "\"Vissor UG (haftungsbeschränkt) is responsible",
+  "reason": "company named Vissor at the owner's request after WB3"
+ },
+ {
+  "page": "SitePrivacy",
+  "match": "\"Vissor is responsible for Penda",
+  "reason": "company named Vissor at the owner's request after WB3"
+ },
+ {
+  "page": "SitePrivacy",
+  "match": "\"legal notice\"",
+  "only": "x ",
+  "reason": "the link sits in the shorter company sentence"
+ },
+ {
+  "page": "SitePrivacy",
+  "shift": {
+   "from_y": 1420,
+   "dy": -30
+  },
+  "reason": "the shorter company sentence is one line shorter"
+ },
+ {
+  "page": "SiteDownload",
+  "match": "\"Free and open source. Version 1.0. macOS 26",
+  "reason": "WB1 brief: the Download page states Version 1.0.0, macOS 26 or later, Apple silicon, the real DMG size (8.4 MB), GPL-3.0 and a source link"
+ },
+ {
+  "page": "SiteDownload",
+  "match": "\"Free and open source, GPL-3.0. Version 1.0.0.",
+  "reason": "WB1 brief: the Download page states Version 1.0.0, macOS 26 or later, Apple silicon, the real DMG size (8.4 MB), GPL-3.0 and a source link"
+ },
+ {
+  "page": "SiteDownload",
+  "match": "\"Source\"",
+  "reason": "WB1 brief: the Download page states Version 1.0.0, macOS 26 or later, Apple silicon, the real DMG size (8.4 MB), GPL-3.0 and a source link"
+ },
+ {
+  "page": "SiteDownload",
+  "match": "\"One file, about 200 MB.\"",
+  "reason": "the real DMG is 8.4 MB, not 200 MB"
+ },
+ {
+  "page": "SiteDownload",
+  "match": "\"One file, 8.4 MB.\"",
+  "reason": "the real DMG is 8.4 MB, not 200 MB"
+ },
+ {
+  "page": "SiteDownload",
+  "match": "\"First launch.",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\""
+ },
+ {
+  "page": "SiteDownload",
+  "match": "\"Install",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\""
+ },
+ {
+  "page": "SiteDownload",
+  "match": "\"Open the DMG",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\""
+ },
+ {
+  "page": "SiteDownload",
+  "match": "\"Open Penda",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\""
+ },
+ {
+  "page": "SiteDownload",
+  "match": "\"macOS says it cannot verify",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\""
+ },
+ {
+  "page": "SiteDownload",
+  "match": "\"Open Anyway",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\""
+ },
+ {
+  "page": "SiteDownload",
+  "match": "\"Open System Settings ›",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\""
+ },
+ {
+  "page": "SiteDownload",
+  "match": "\"Confirm once",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\""
+ },
+ {
+  "page": "SiteDownload",
+  "match": "\"Confirm with your password",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\""
+ },
+ {
+  "page": "SiteDownload",
+  "match": "\"Hand control is experimental.",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\""
+ },
+ {
+  "page": "SiteDownload",
+  "match": "\"01\"",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\": its step numbers",
+  "only": "not on board"
+ },
+ {
+  "page": "SiteDownload",
+  "match": "\"02\"",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\": its step numbers",
+  "only": "not on board"
+ },
+ {
+  "page": "SiteDownload",
+  "match": "\"03\"",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\": its step numbers",
+  "only": "not on board"
+ },
+ {
+  "page": "SiteDownload",
+  "match": "\"04\"",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\": its step numbers",
+  "only": "not on board"
+ },
+ {
+  "page": "MobDownload",
+  "match": "\"Free and open source. Version 1.0. macOS 26",
+  "reason": "WB1 brief: the Download page states Version 1.0.0, macOS 26 or later, Apple silicon, the real DMG size (8.4 MB), GPL-3.0 and a source link"
+ },
+ {
+  "page": "MobDownload",
+  "match": "\"Free and open source, GPL-3.0. Version 1.0.0.",
+  "reason": "WB1 brief: the Download page states Version 1.0.0, macOS 26 or later, Apple silicon, the real DMG size (8.4 MB), GPL-3.0 and a source link"
+ },
+ {
+  "page": "MobDownload",
+  "match": "\"Source\"",
+  "reason": "WB1 brief: the Download page states Version 1.0.0, macOS 26 or later, Apple silicon, the real DMG size (8.4 MB), GPL-3.0 and a source link"
+ },
+ {
+  "page": "MobDownload",
+  "match": "\"One file, about 200 MB.\"",
+  "reason": "the real DMG is 8.4 MB, not 200 MB"
+ },
+ {
+  "page": "MobDownload",
+  "match": "\"One file, 8.4 MB.\"",
+  "reason": "the real DMG is 8.4 MB, not 200 MB"
+ },
+ {
+  "page": "MobDownload",
+  "match": "\"First launch.",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\""
+ },
+ {
+  "page": "MobDownload",
+  "match": "\"Install",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\""
+ },
+ {
+  "page": "MobDownload",
+  "match": "\"Open the DMG",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\""
+ },
+ {
+  "page": "MobDownload",
+  "match": "\"Open Penda",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\""
+ },
+ {
+  "page": "MobDownload",
+  "match": "\"macOS says it cannot verify",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\""
+ },
+ {
+  "page": "MobDownload",
+  "match": "\"Open Anyway",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\""
+ },
+ {
+  "page": "MobDownload",
+  "match": "\"Open System Settings ›",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\""
+ },
+ {
+  "page": "MobDownload",
+  "match": "\"Confirm once",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\""
+ },
+ {
+  "page": "MobDownload",
+  "match": "\"Confirm with your password",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\""
+ },
+ {
+  "page": "MobDownload",
+  "match": "\"Hand control is experimental.",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\""
+ },
+ {
+  "page": "MobDownload",
+  "match": "\"01\"",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\": its step numbers",
+  "only": "not on board"
+ },
+ {
+  "page": "MobDownload",
+  "match": "\"02\"",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\": its step numbers",
+  "only": "not on board"
+ },
+ {
+  "page": "MobDownload",
+  "match": "\"03\"",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\": its step numbers",
+  "only": "not on board"
+ },
+ {
+  "page": "MobDownload",
+  "match": "\"04\"",
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\": its step numbers",
+  "only": "not on board"
+ },
+ {
+  "page": "SiteDownload",
+  "shift": {
+   "from_y": 2000,
+   "dy": 630
+  },
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\": the block is 630 px tall"
+ },
+ {
+  "page": "MobDownload",
+  "shift": {
+   "from_y": 1400,
+   "dy": 745
+  },
+  "reason": "WB1 brief: a First launch block (Penda is not notarized) and the line \"Hand control is experimental.\": the block is 745 px tall"
+ },
+ {
+  "page": "SiteRequirements",
+  "match": "\"1 GB for the app\"",
+  "reason": "WB2 requirements corrections, true for Penda 1.0: the app takes about 20 MB, not 1 GB"
+ },
+ {
+  "page": "SiteRequirements",
+  "match": "\"20 MB for the app\"",
+  "reason": "WB2 requirements corrections, true for Penda 1.0: the app takes about 20 MB, not 1 GB"
+ },
+ {
+  "page": "SiteRequirements",
+  "match": "\"Built-in or Continuity Camera\"",
+  "reason": "WB2 requirements corrections, true for Penda 1.0: USB cameras work too"
+ },
+ {
+  "page": "SiteRequirements",
+  "match": "\"Built-in, USB or Continuity Camera\"",
+  "reason": "WB2 requirements corrections, true for Penda 1.0: USB cameras work too"
+ },
+ {
+  "page": "SiteRequirements",
+  "match": "\"Any Mac camera. Works best",
+  "reason": "WB2 requirements corrections, true for Penda 1.0: no tested hand distance; hand control is experimental (owner's instruction)"
+ },
+ {
+  "page": "SiteRequirements",
+  "match": "\"Any Mac camera, built-in, USB",
+  "reason": "WB2 requirements corrections, true for Penda 1.0: no tested hand distance; hand control is experimental (owner's instruction)"
+ },
+ {
+  "page": "SiteRequirements",
+  "match": "\"16 GB of memory renders in bands",
+  "reason": "WB2 requirements corrections, true for Penda 1.0: every Apple silicon Mac renders A3 300 dpi; no memory tier exists"
+ },
+ {
+  "page": "SiteRequirements",
+  "match": "\"Rendered again at full size",
+  "reason": "WB2 requirements corrections, true for Penda 1.0: every Apple silicon Mac renders A3 300 dpi; no memory tier exists"
+ },
+ {
+  "page": "SiteRequirements",
+  "match": "\"4K video export\"",
+  "reason": "WB2 requirements corrections, true for Penda 1.0: Penda 1.0 has no video export (owner's instruction): the card shows 8K image export"
+ },
+ {
+  "page": "SiteRequirements",
+  "match": "\"M2 or later keeps 60 fps",
+  "reason": "WB2 requirements corrections, true for Penda 1.0: Penda 1.0 has no video export (owner's instruction)"
+ },
+ {
+  "page": "SiteRequirements",
+  "match": "\"8K image export\"",
+  "reason": "WB2 requirements corrections, true for Penda 1.0: Penda 1.0 has no video export: the card shows 8K image export"
+ },
+ {
+  "page": "SiteRequirements",
+  "match": "\"Rendered again at 7680 px",
+  "reason": "WB2 requirements corrections, true for Penda 1.0: Penda 1.0 has no video export: the card shows 8K image export"
+ },
+ {
+  "page": "SiteReleases",
+  "only": "missing on page",
+  "match": "\"",
+  "reason": "release notes come from CHANGELOG.md: Penda has one release, 1.0.0; the board's 1.0 items and the 0.9 and 0.8 betas are placeholder history"
+ },
+ {
+  "page": "SiteReleases",
+  "only": "not on board",
+  "match": "\"",
+  "reason": "release notes come from CHANGELOG.md: Penda has one release, 1.0.0; the board's 1.0 items and the 0.9 and 0.8 betas are placeholder history"
+ },
+ {
+  "page": "SiteReleases",
+  "match": "\"Hands\"",
+  "reason": "release notes come from CHANGELOG.md: Penda has one release, 1.0.0; the board's 1.0 items and the 0.9 and 0.8 betas are placeholder history: the board's first \"Hands\" is a release item, so it pairs with the footer link"
+ },
+ {
+  "page": "SiteReleases",
+  "match": "\"Colour\"",
+  "only": "y 739->",
+  "reason": "release notes come from CHANGELOG.md (one release, 1.0.0): its Colour item sits lower in the longer 1.0.0 list"
+ },
+ {
+  "page": "SiteReleases",
+  "match": "\"Export\"",
+  "only": "y 832->",
+  "reason": "release notes come from CHANGELOG.md (one release, 1.0.0): its Export item sits lower in the longer 1.0.0 list"
+ },
+ {
+  "page": "SiteReleases",
+  "shift": {
+   "from_y": 1100,
+   "dy": -115
+  },
+  "reason": "release notes come from CHANGELOG.md (one release, 1.0.0): the page is 115 px shorter than the board's three versions"
+ },
+ {
+  "page": "SiteReleases",
+  "match": "\"Liquids\"",
+  "reason": "release notes come from CHANGELOG.md: \"Liquids\" is the first 1.0.0 item; on the board it is a 0.8 beta item"
+ },
+ {
+  "page": "SiteHelp",
+  "match": "\"First launch.",
+  "reason": "WB2: the Help page carries the First launch block (Penda is not notarized) and the line that hand control is experimental"
+ },
+ {
+  "page": "SiteHelp",
+  "match": "\"Penda is not notarized",
+  "reason": "WB2: the Help page carries the First launch block (Penda is not notarized) and the line that hand control is experimental"
+ },
+ {
+  "page": "SiteHelp",
+  "match": "\"Install",
+  "reason": "WB2: the Help page carries the First launch block (Penda is not notarized) and the line that hand control is experimental"
+ },
+ {
+  "page": "SiteHelp",
+  "match": "\"Open the DMG",
+  "reason": "WB2: the Help page carries the First launch block (Penda is not notarized) and the line that hand control is experimental"
+ },
+ {
+  "page": "SiteHelp",
+  "match": "\"Open Penda",
+  "reason": "WB2: the Help page carries the First launch block (Penda is not notarized) and the line that hand control is experimental"
+ },
+ {
+  "page": "SiteHelp",
+  "match": "\"macOS says it cannot verify",
+  "reason": "WB2: the Help page carries the First launch block (Penda is not notarized) and the line that hand control is experimental"
+ },
+ {
+  "page": "SiteHelp",
+  "match": "\"Open Anyway",
+  "reason": "WB2: the Help page carries the First launch block (Penda is not notarized) and the line that hand control is experimental"
+ },
+ {
+  "page": "SiteHelp",
+  "match": "\"Open System Settings ›",
+  "reason": "WB2: the Help page carries the First launch block (Penda is not notarized) and the line that hand control is experimental"
+ },
+ {
+  "page": "SiteHelp",
+  "match": "\"Confirm once",
+  "reason": "WB2: the Help page carries the First launch block (Penda is not notarized) and the line that hand control is experimental"
+ },
+ {
+  "page": "SiteHelp",
+  "match": "\"Confirm with your password",
+  "reason": "WB2: the Help page carries the First launch block (Penda is not notarized) and the line that hand control is experimental"
+ },
+ {
+  "page": "SiteHelp",
+  "match": "\"Hand control is experimental",
+  "reason": "WB2: the Help page carries the First launch block (Penda is not notarized) and the line that hand control is experimental"
+ },
+ {
+  "page": "SiteHelp",
+  "match": "\"01\"",
+  "only": "not on board",
+  "reason": "WB2: the Help page carries the First launch block (Penda is not notarized) and the line that hand control is experimental: its step numbers"
+ },
+ {
+  "page": "SiteHelp",
+  "match": "\"02\"",
+  "only": "not on board",
+  "reason": "WB2: the Help page carries the First launch block (Penda is not notarized) and the line that hand control is experimental: its step numbers"
+ },
+ {
+  "page": "SiteHelp",
+  "match": "\"03\"",
+  "only": "not on board",
+  "reason": "WB2: the Help page carries the First launch block (Penda is not notarized) and the line that hand control is experimental: its step numbers"
+ },
+ {
+  "page": "SiteHelp",
+  "match": "\"04\"",
+  "only": "not on board",
+  "reason": "WB2: the Help page carries the First launch block (Penda is not notarized) and the line that hand control is experimental: its step numbers"
+ },
+ {
+  "page": "SiteHelp",
+  "match": "\"Is hand control finished?\"",
+  "reason": "hand control is experimental (owner's instruction): the FAQ says so"
+ },
+ {
+  "page": "SiteHelp",
+  "match": "\"Save the painting as a print, a vector, a 3D re",
+  "reason": "Penda 1.0 has no video export (owner's instruction)"
+ },
+ {
+  "page": "SiteHelp",
+  "match": "\"Save the painting as a print, a vector or a 3D",
+  "reason": "Penda 1.0 has no video export (owner's instruction)"
+ },
+ {
+  "page": "SiteHelp",
+  "match": "\"Check that Penda has camera access",
+  "reason": "no tested hand distance exists, so the 40 to 80 cm figure is gone; Penda asks you to move closer or back"
+ },
+ {
+  "page": "SiteHelp",
+  "shift": {
+   "from_y": 700,
+   "dy": 577
+  },
+  "reason": "WB2: the Help page carries the First launch block (Penda is not notarized) and the line that hand control is experimental: the block is 577 px tall"
+ },
+ {
+  "page": "SiteHelp",
+  "shift": {
+   "from_y": 1000,
+   "dy": 148
+  },
+  "reason": "the experimental FAQ item is 148 px tall"
+ },
+ {
+  "page": "SiteExport",
+  "only": "missing on page",
+  "match": "\"",
+  "reason": "Export carries Penda 1.0's real formats and limits (owner's instruction): no video, prints up to 1 m at 300 dpi, 8K images"
+ },
+ {
+  "page": "SiteExport",
+  "only": "not on board",
+  "match": "\"",
+  "reason": "Export carries Penda 1.0's real formats and limits (owner's instruction): no video, prints up to 1 m at 300 dpi, 8K images"
+ },
+ {
+  "page": "SiteExport",
+  "match": "\"4K\"",
+  "only": "x ",
+  "reason": "Export carries Penda 1.0's real formats and limits (owner's instruction): no video, prints up to 1 m at 300 dpi, 8K images: the Image card's first tag, 16-bit, is wider than the board's MP4"
+ },
+ {
+  "page": "SiteExport",
+  "match": "box of \"PNG\"",
+  "reason": "Export carries Penda 1.0's real formats and limits (owner's instruction): no video, prints up to 1 m at 300 dpi, 8K images: the details table has five formats, not six (no MP4)"
+ },
+ {
+  "page": "MobExport",
+  "only": "missing on page",
+  "match": "\"",
+  "reason": "Export carries Penda 1.0's real formats and limits (owner's instruction): no video, prints up to 1 m at 300 dpi, 8K images"
+ },
+ {
+  "page": "MobExport",
+  "only": "not on board",
+  "match": "\"",
+  "reason": "Export carries Penda 1.0's real formats and limits (owner's instruction): no video, prints up to 1 m at 300 dpi, 8K images"
+ },
+ {
+  "page": "MobExport",
+  "match": "\"4K\"",
+  "only": "x ",
+  "reason": "Export carries Penda 1.0's real formats and limits (owner's instruction): no video, prints up to 1 m at 300 dpi, 8K images: the Image card's first tag, 16-bit, is wider than the board's MP4"
+ },
+ {
+  "page": "MobExport",
+  "match": "box of \"PNG\"",
+  "reason": "Export carries Penda 1.0's real formats and limits (owner's instruction): no video, prints up to 1 m at 300 dpi, 8K images: the details table has five formats, not six (no MP4)"
+ },
+ {
+  "page": "SiteExport",
+  "shift": {
+   "from_y": 3600,
+   "dy": -68.5
+  },
+  "reason": "Export carries Penda 1.0's real formats (owner's instruction): the details table has no MP4 row"
+ },
+ {
+  "page": "MobExport",
+  "shift": {
+   "from_y": 2600,
+   "dy": -52
+  },
+  "reason": "Export carries Penda 1.0's real formats (owner's instruction): the details table has no MP4 row"
+ },
+ {
+  "page": "SiteHands",
+  "match": "\"Hand control is experimental",
+  "reason": "hand control is experimental (owner's instruction): the line sits under the intro"
+ },
+ {
+  "page": "SiteHands",
+  "match": "\"The camera sees 30 frames a second",
+  "reason": "the camera runs at 30 to 60 frames a second, not a fixed 30"
+ },
+ {
+  "page": "SiteHands",
+  "match": "\"The camera sees 30 to 60 frames",
+  "reason": "the camera runs at 30 to 60 frames a second, not a fixed 30"
+ },
+ {
+  "page": "SiteHands",
+  "shift": {
+   "from_y": 420,
+   "dy": 39.6
+  },
+  "reason": "hand control is experimental (owner's instruction): the line sits under the intro: it adds 39.6 px"
+ },
+ {
+  "page": "MobHands",
+  "match": "\"Hand control is experimental",
+  "reason": "hand control is experimental (owner's instruction): the line sits under the intro"
+ },
+ {
+  "page": "MobHands",
+  "match": "\"The camera sees 30 frames a second",
+  "reason": "the camera runs at 30 to 60 frames a second, not a fixed 30"
+ },
+ {
+  "page": "MobHands",
+  "match": "\"The camera sees 30 to 60 frames",
+  "reason": "the camera runs at 30 to 60 frames a second, not a fixed 30"
+ },
+ {
+  "page": "MobHands",
+  "shift": {
+   "from_y": 300,
+   "dy": 27.5
+  },
+  "reason": "hand control is experimental (owner's instruction): the line sits under the intro: it adds 27.5 px"
+ },
+ {
+  "page": "SiteColour",
+  "only": "missing on page",
+  "match": "\"",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "only": "not on board",
+  "match": "\"",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Ultramarine\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Alizarin crimson\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Raw sienna\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Chinese white\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Burnt sienna\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Cerulean\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Phthalo blue\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Sap green\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Quinacridone rose\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Cadmium yellow\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Payne's grey\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Titanium white\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Granulates\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Staining\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Lifts\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Ultramarine\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Alizarin crimson\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Raw sienna\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Chinese white\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Burnt sienna\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Cerulean\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Phthalo blue\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Sap green\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Quinacridone rose\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Cadmium yellow\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Payne's grey\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Titanium white\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Granulates\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Staining\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Lifts\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "SiteColour",
+  "shift": {
+   "from_y": 3150,
+   "dy": -168.2
+  },
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments: the library is 168.2 px shorter"
+ },
+ {
+  "page": "MobColour",
+  "only": "missing on page",
+  "match": "\"",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "only": "not on board",
+  "match": "\"",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Ultramarine\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Alizarin crimson\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Raw sienna\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Chinese white\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Burnt sienna\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Cerulean\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Phthalo blue\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Sap green\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Quinacridone rose\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Cadmium yellow\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Payne's grey\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Titanium white\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Granulates\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Staining\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Lifts\"",
+  "only": "y ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Ultramarine\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Alizarin crimson\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Raw sienna\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Chinese white\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Burnt sienna\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Cerulean\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Phthalo blue\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Sap green\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Quinacridone rose\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Cadmium yellow\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Payne's grey\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Titanium white\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Granulates\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Staining\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "match": "\"Lifts\"",
+  "only": "x ",
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments"
+ },
+ {
+  "page": "MobColour",
+  "shift": {
+   "from_y": 1900,
+   "dy": -284.1
+  },
+  "reason": "the pigment library is Penda 1.0's real watercolour paper library (12 pigments, PendaEngine Palettes.swift) with the app's own tags; the board shows 24 placeholder pigments: the library is 284.1 px shorter"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Gold\"",
+  "reason": "the chips name pigments that the material really uses (India ink, Crimson, Gold, Teal)"
+ },
+ {
+  "page": "SiteColour",
+  "match": "\"Titanium white\"",
+  "reason": "the chips name pigments that the material really uses (India ink, Crimson, Gold, Teal): the board's first Titanium white is a chip"
+ },
+ {
+  "page": "MobMaterials",
+  "match": "\"Blooms\"",
+  "only": "y ",
+  "reason": "on the mobile board the three big captions' tags have margin-top:-40px and sit on top of the description; the site keeps the tags below the text, so each caption is 26 px taller"
+ },
+ {
+  "page": "MobMaterials",
+  "match": "\"Sinks\"",
+  "only": "y ",
+  "reason": "on the mobile board the three big captions' tags have margin-top:-40px and sit on top of the description; the site keeps the tags below the text, so each caption is 26 px taller"
+ },
+ {
+  "page": "MobMaterials",
+  "match": "\"Curls\"",
+  "only": "y ",
+  "reason": "on the mobile board the three big captions' tags have margin-top:-40px and sit on top of the description; the site keeps the tags below the text, so each caption is 26 px taller"
+ },
+ {
+  "page": "MobMaterials",
+  "match": "\"Drops\"",
+  "only": "y ",
+  "reason": "on the mobile board the three big captions' tags have margin-top:-40px and sit on top of the description; the site keeps the tags below the text, so each caption is 26 px taller"
+ },
+ {
+  "page": "MobMaterials",
+  "match": "\"Rings\"",
+  "only": "y ",
+  "reason": "on the mobile board the three big captions' tags have margin-top:-40px and sit on top of the description; the site keeps the tags below the text, so each caption is 26 px taller"
+ },
+ {
+  "page": "MobMaterials",
+  "match": "\"255 colours\"",
+  "only": "y ",
+  "reason": "on the mobile board the three big captions' tags have margin-top:-40px and sit on top of the description; the site keeps the tags below the text, so each caption is 26 px taller"
+ },
+ {
+  "page": "MobMaterials",
+  "match": "\"Glazes\"",
+  "only": "y ",
+  "reason": "on the mobile board the three big captions' tags have margin-top:-40px and sit on top of the description; the site keeps the tags below the text, so each caption is 26 px taller"
+ },
+ {
+  "page": "MobMaterials",
+  "match": "\"Granulates\"",
+  "only": "y ",
+  "reason": "on the mobile board the three big captions' tags have margin-top:-40px and sit on top of the description; the site keeps the tags below the text, so each caption is 26 px taller"
+ },
+ {
+  "page": "MobMaterials",
+  "match": "box of \"Water\"",
+  "reason": "on the mobile board the three big captions' tags have margin-top:-40px and sit on top of the description; the site keeps the tags below the text, so each caption is 26 px taller"
+ },
+ {
+  "page": "MobMaterials",
+  "match": "box of \"Ebru\"",
+  "reason": "on the mobile board the three big captions' tags have margin-top:-40px and sit on top of the description; the site keeps the tags below the text, so each caption is 26 px taller"
+ },
+ {
+  "page": "MobMaterials",
+  "match": "box of \"Watercolour paper\"",
+  "reason": "on the mobile board the three big captions' tags have margin-top:-40px and sit on top of the description; the site keeps the tags below the text, so each caption is 26 px taller"
+ },
+ {
+  "page": "MobMaterials",
+  "shift": {
+   "from_y": 1700,
+   "dy": 26.5
+  },
+  "reason": "on the mobile board the three big captions' tags have margin-top:-40px and sit on top of the description; the site keeps the tags below the text, so each caption is 26 px taller"
+ },
+ {
+  "page": "MobMaterials",
+  "shift": {
+   "from_y": 3505,
+   "dy": 26
+  },
+  "reason": "on the mobile board the three big captions' tags have margin-top:-40px and sit on top of the description; the site keeps the tags below the text, so each caption is 26 px taller"
+ },
+ {
+  "page": "MobMaterials",
+  "shift": {
+   "from_y": 5330,
+   "dy": 26
+  },
+  "reason": "on the mobile board the three big captions' tags have margin-top:-40px and sit on top of the description; the site keeps the tags below the text, so each caption is 26 px taller"
+ }
+]

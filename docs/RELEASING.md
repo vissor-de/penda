@@ -28,7 +28,7 @@ penda.pro lives in `site/` and is deployed to Cloudflare Pages (project `penda`)
 
 1. Update `/releases/` (`site/releases/index.html`) with the new version's notes from CHANGELOG.md, its date and its GitHub release link.
 2. Update the Download page (`site/download/index.html`): the version number and the DMG size, in the page text and in its description meta tags.
-3. Run `python3 site/tools/check-links.py` and `python3 site/tools/check-rules.py`.
+3. Run `python3 site/tools/check-links.py`, `python3 site/tools/check-rules.py` and `site/tools/compare-boards.py` (needs Playwright); all must pass.
 4. Deploy from the repository root:
 
 ```bash
